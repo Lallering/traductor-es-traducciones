@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disable Lightning Render": "Desactivar renderizado de rayos",
+  "General": "General",
+  "Hide Lightning": "Ocultar rayos",
+  "Stops lightning bolts from being rendered. The bolt still strikes and still makes its sound.": "Evita que los rayos sean renderizados. El rayo aún golpea y produce su sonido."
+ }
+}

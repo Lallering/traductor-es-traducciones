@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "0% turns spawning off, 100% means base spawn rate": "0% desactiva la generación, 100% significa la tasa de generación base",
+  "Additional block states that drop leaves": "Estados adicionales del bloque que dejan caer hojas",
+  "Adjusts the spawn rate of leaves which are about to decay.": "Ajusta la tasa de generación de hojas que están a punto de descomponerse.",
+  "After enabling this setting, a restart is required!": "Después de habilitar esta configuración, es necesario reiniciar el juego.",
+  "Are these conifer leaves?": "¿Son estas hojas de coníferas?",
+  "Changes the vanilla cherry petals spawn rate in factors of 10%, i.e.\n5 = 50% (half rate)\n10 = 100% (original rate)\n20 = 200% (double rate)": "Cambia la tasa de generación de pétalos de cereza de la versión original en factores del 10%, es decir:\n5 = 50% (mitad de la tasa)\n10 = 100% (tasa original)\n20 = 200% (el doble de la tasa)",
+  "Cherry Petals Spawn Rate": "Tasa de generación de pétalos de cereza",
+  "Drop some leaves when this block is hit or decays?": "¿Dejar caer hojas al golpear este bloque o al descomponerse?",
+  "E.g. minecraft:pink_wool or minecraft:bamboo[leaves=large].": "Ejemplo: minecraft:lana_rosa o minecraft:bambú[hojas=grandes].",
+  "How many snowflakes fall from snowy trees over time": "Cuántos copos de nieve caen de los árboles nevados con el tiempo",
+  "Leaves only fall from a block if there's enough free space below it": "Las hojas solo caen de un bloque si hay suficiente espacio libre debajo.",
+  "Leaves will not spawn inside this radius around the player.": "Las hojas no se generarán dentro de este radio alrededor del jugador.",
+  "Only works in singleplayer.": "Solo funciona en modo jugador individual.",
+  "There's always some amount of wind, this option allows for stronger wind": "Siempre hay una cierta cantidad de viento, esta opción permite un viento más fuerte",
+  "When a leaf block decays/turns to air it'll spawn some leaves.": "Cuando un bloque de hoja se descompone/se convierte en aire, generará algunas hojas."
+ }
+}

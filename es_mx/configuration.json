@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Add element": "Añadir elemento",
+  "Alpha: %s": "Alfa: %s",
+  "Are you sure you want to discard your currently made changes?": "¿Estás seguro de que quieres descartar los cambios realizados?",
+  "Are you sure you want to reset config back to default values?": "¿Estás seguro de que quieres restablecer la configuración a los valores predeterminados?",
+  "Back": "Atrás",
+  "Blue: %s": "Azul: %s",
+  "Cancel": "Cancelar",
+  "Character field cannot be empty!": "El campo de caracteres no puede estar vacío.",
+  "Confirm": "Confirmar",
+  "Edit": "Editar",
+  "False": "Falso",
+  "Green: %s": "Verde: %s",
+  "Red: %s": "Rojo: %s",
+  "Rollback changes": "Deshacer cambios",
+  "Select color": "Seleccionar color",
+  "Select config": "Seleccionar configuración",
+  "True": "Verdadero",
+  "Use default config": "Usar configuración predeterminada",
+  "Value '%s' does not match pattern \\%s\\!": "El valor '%s' no coincide con el patrón \\%s\\!",
+  "Value '%s' is not a valid number!": "El valor '%s' no es un número válido.",
+  "Value '%s' is not from interval <%s;%s>!": "El valor '%s' no está dentro del intervalo <%s;%s>!"
+ }
+}

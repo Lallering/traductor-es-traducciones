@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   "Bartering Station": "Estación de trueque",
-  "Found %s piglin(s) nearby for bartering": "Se encontraron %s piglin(s) cerca para intercambiar"
+  "Found %s piglin(s) nearby for bartering": "Se encontraron %s piglin(s) cerca para intercambiar",
+  "§6Bartering Station": "§6Estación de trueque"
  }
 }

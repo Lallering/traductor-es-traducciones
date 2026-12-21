@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   "\nmacOS is known to have issues with many shader packs.": "\nmacOS es conocido por tener problemas con muchos paquetes de shaders.",
+  "Iris encountered an issue trying to load the shader; please report this to Iris developers. ": "Iris encontró un problema al intentar cargar el shader; por favor, informa de esto a los desarrolladores de Iris.",
   "Oculus encountered an issue trying to load the shader; please report this to Oculus developers. ": "Oculus encontró un problema al intentar cargar el shader; por favor repórtalo a los desarrolladores de Oculus. ",
   "Shader Packs...": "Paquetes de shaders...",
   "The color space to transform the screen to. Works on top of shader packs. Use SRGB if unsure.": "El espacio de color al que transformar la pantalla. Funciona sobre los paquetes de shaders. Usa SRGB si no estás seguro.",

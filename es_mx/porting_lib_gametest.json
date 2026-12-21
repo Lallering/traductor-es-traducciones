@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Area Selector": "Selector de área",
+  "Exported to %s": "Exportado a %s",
+  "Failed to export area, see log for details.": "Error al exportar el área, consulta el registro para más detalles.",
+  "First position: %s": "Primera posición: %s",
+  "No area is currently selected.": "No hay área seleccionada actualmente.",
+  "Paths may not contain '..' as it may be used to escape the export directory.": "Las rutas no pueden contener '..' ya que podría usarse para salir del directorio de exportación.",
+  "Selection cleared.": "Selección eliminada.",
+  "Selection: %s to %s": "Selección: %s a %s",
+  "Shift-click to deselect.": "Mantén Shift y haz clic para deseleccionar.",
+  "Successfully selected first position.": "Primera posición seleccionada correctamente.",
+  "Successfully selected second position.": "Segunda posición seleccionada correctamente.",
+  "This item requires operator permissions.": "Este ítem requiere permisos de operador.",
+  "You must be holding an Area Selector which has an area selected.": "Debes estar sosteniendo un Selector de área que tenga un área seleccionada."
+ }
+}

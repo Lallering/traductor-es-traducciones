@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Failed to sync configs to client": "Error al sincronizar las configuraciones con el cliente",
+  "You do not have permission to edit configs on this server": "No tienes permiso para editar las configuraciones en este servidor"
+ }
+}

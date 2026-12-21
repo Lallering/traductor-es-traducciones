@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A restart is required for this change to take effect": "Se requiere un reinicio para que este cambio surta efecto",
+  "If you believe this is a false positive, please contact the mod author": "Si cree que esto es un falso positivo, comuníquese con el autor del mod",
+  "Sites such as %s %s and can be used to %s. Mods can be officially found on %s and %s.": "Sitios como %s %s y pueden ser utilizados para %s. Los mods se pueden encontrar oficialmente en %s y %s.",
+  "The following mod files have been renamed - this is often a sign of a mod being %s.": "Los siguientes archivos de mod han sido renombrados, lo cual a menudo es una señal de que un mod está %s.",
+  "This message will only appear once. %s.": "Este mensaje solo aparecerá una vez. %s.",
+  "Value should match the following regular expression: %s": "El valor debe coincidir con la siguiente expresión regular: %s"
+ }
+}

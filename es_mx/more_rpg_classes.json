@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Air Power Fuse": "Poder del aire (fusilador)",
+  "Arcane Power Fuse": "Poder arcano (fusilador)",
+  "Armor Piercing": "Perforación de armadura",
+  "Bleeding Chance": "Probabilidad de sangrado",
+  "Burning Chance": "Probabilidad de quemadura",
+  "Damage Reflect": "Reflexión de daño",
+  "Damage Taken": "Daño recibido",
+  "Earth Power Fuse": "Poder de la tierra (fusilador)",
+  "Fire Power Fuse": "Poder de fuego (fusilador)",
+  "Freeze Chance": "Probabilidad de congelación",
+  "Frost Power Fuse": "Poder de escarcha (fusilador)",
+  "Healing Power Fuse": "Poder de curación (fusilador)",
+  "Healing Taken": "Curación recibida",
+  "Lifesteal": "Drenaje de vida",
+  "Poison Chance": "Probabilidad de veneno",
+  "Rage Power": "Poder de la ira",
+  "Spell Vampire": "Vampirismo de hechizos",
+  "Stagger Chance": "Probabilidad de tambaleo",
+  "Stun Chance": "Probabilidad de aturdimiento",
+  "Water Power Fuse": "Poder del agua (fusilador)"
+ }
+}

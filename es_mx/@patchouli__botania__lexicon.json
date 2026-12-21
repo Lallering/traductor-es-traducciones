@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "botania.category.functionalFlowers.description": "botania.category.functionalFlowers.description",
+  "botania.category.generationFlowers.description": "botania.category.generationFlowers.description",
+  "botania.challenge.animalFarm.desc": "botania.challenge.animalFarm.desc",
+  "botania.challenge.apothecaryRefill.desc": "botania.challenge.apothecaryRefill.desc",
+  "botania.challenge.autoQuarry.desc": "botania.challenge.autoQuarry.desc",
+  "botania.challenge.boneMealFarm.desc": "botania.challenge.boneMealFarm.desc",
+  "botania.challenge.cobbleGen.desc": "botania.challenge.cobbleGen.desc",
+  "botania.challenge.entropinnyumSetup.desc": "botania.challenge.entropinnyumSetup.desc",
+  "botania.challenge.flowerFarm.desc": "botania.challenge.flowerFarm.desc",
+  "botania.challenge.fullCropFarm.desc": "botania.challenge.fullCropFarm.desc",
+  "botania.challenge.kekimurusSetup.desc": "botania.challenge.kekimurusSetup.desc",
+  "botania.challenge.mobTower.desc": "botania.challenge.mobTower.desc",
+  "botania.challenge.potionBrewer.desc": "botania.challenge.potionBrewer.desc",
+  "botania.challenge.pureDaisy.desc": "botania.challenge.pureDaisy.desc",
+  "botania.challenge.recordFarm.desc": "botania.challenge.recordFarm.desc",
+  "botania.challenge.reedFarm.desc": "botania.challenge.reedFarm.desc",
+  "botania.challenge.runeCrafter.desc": "botania.challenge.runeCrafter.desc",
+  "botania.challenge.shulkMeNotSetup.desc": "botania.challenge.shulkMeNotSetup.desc",
+  "botania.challenge.spectrolusSetup.desc": "botania.challenge.spectrolusSetup.desc",
+  "botania.challenge.treeFarm.desc": "botania.challenge.treeFarm.desc",
+  "botania.page.elfResources2.title": "botania.page.elfResources2.title",
+  "botaniamisc.challengeInfo": "botaniamisc.challengeInfo"
+ }
+}

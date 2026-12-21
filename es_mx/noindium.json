@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Warning: One or more mods present in your game client might have issues caused by the use of Optifabric, ranging from minor visual artifacts to game crashes. It's recommended to remove the mod to avoid these issues and more. If you needed Optifine for one reason or another, check LambdAurora's Optifine Alternatives list:": "Advertencia: Uno o más mods presentes en tu cliente de juego podrían tener problemas causados por el uso de OptiFabric, que van desde pequeños artefactos visuales hasta fallos del juego. Se recomienda eliminar el mod para evitar estos problemas y más. Si necesitas OptiFine por alguna razón, consulta la lista de alternativas de OptiFine de LambdAurora:",
+  "Warning: One or more mods present in your game client might have issues caused by the use of the Sodium mod without Indium, ranging from minor visual artifacts to game crashes. Click on one of the buttons below to download Indium and avoid these issues and more:": "Advertencia: Uno o más mods presentes en tu cliente de juego podrían tener problemas causados por el uso de Sodium sin Indium, que van desde pequeños artefactos visuales hasta fallos del juego. Haz clic en uno de los botones de abajo para descargar Indium y evitar estos problemas y más:",
+  "Warning: Optifabric present on game client": "Advertencia: OptiFabric detectado en el cliente del juego"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Enables the dynamic lighting of entities that have the Glowing effect.": "Activa la iluminación dinámica de las entidades que tienen el efecto Luminiscencia.",
+  "Enables the dynamic lighting of the Warden's sonic boom attack particles.": "Activa la iluminación dinámica de las partículas del ataque de onda sónica del Guardián.",
+  "First-Person Dynamic Lighting: %s": "Iluminación dinámica en primera persona: %s",
+  "Glowing Effect": "Efecto luminiscencia",
+  "Toggle First-Person Lighting": "Activar iluminación dinámica en primera persona",
+  "Warden Sonic Boom": "Onda sónica del guardián"
+ }
+}

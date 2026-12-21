@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Bobby Config": "Configuración de Bobby",
+  "Bobby is not enabled for this world.": "Bobby no está habilitado para este mundo.",
+  "Changes the maximum value configurable for Render Distance.\n\nRequires Sodium.": "Cambia el valor máximo configurable para la Distancia de Renderizado.\n\nRequiere Sodium.",
+  "Chunk Unload Delay (Seconds)": "Retraso de descarga de bloques (Segundos)",
+  "Cleanup Unused Regions (Days)": "Limpiar regiones no utilizadas (Días)",
+  "Delays the unloading of chunks which are outside your view distance.\nSaves you from having to reload all chunks when\nleaving an area for a short moment (e.g. cut scenes).\nDoes not work across dimensions.": "Retrasa la descarga de bloques que están fuera de tu distancia de visión.\nTe ahorra tener que volver a cargar todos los bloques cuando\nsales de un área por un corto momento (por ejemplo, escenas cortas).\nNo funciona entre dimensiones.",
+  "Delete regions from the cache when they have not been loaded for X days.\n\nThe cache for a given world is cleaned up whenever you disconnect from the server.\nEntire worlds are cleaned up when the game starts and you have not visited them for X days.\n\nSet to -1 to disabled.\nSet to 0 to clean up everything after every disconnect.": "Elimina regiones de la caché cuando no se han cargado durante X días.\n\nLa caché para un mundo dado se limpia cada vez que te desconectas del servidor.\nLos mundos completos se limpian cuando el juego se inicia y no los has visitado durante X días.\n\nEstablece a -1 para deshabilitar.\nEstablece a 0 para limpiar todo después de cada desconexión.",
+  "Disable Block Entites": "Deshabilitar entidades de bloque",
+  "Do not load block entities (e.g. chests) in fake chunks.\nThese need updating every tick which can add up.\n\nEnabled by default because the render distance for block entities is usually smaller than the server-view distance anyway.": "No cargar entidades de bloque (por ejemplo, cofres) en bloques falsos.\nEstos necesitan ser actualizados cada tic, lo que puede sumar.\n\nHabilitado por defecto porque la distancia de renderizado para las entidades de bloque suele ser menor que la distancia de visión del servidor de todos modos.",
+  "Enabled": "Habilitado",
+  "Max Render Distance": "Distancia de renderizado máxima",
+  "Overwrites the view-distance of the integrated server.\nThis allows Bobby to be useful in Singleplayer.\n\nDisabled when at 0.\nBobby is active in singleplayer only if this is enabled.\nRequires re-log to en-/disable.": "Sobreescribe la distancia de visión del servidor integrado.\nEsto permite que Bobby sea útil en el modo Un solo jugador.\n\nDeshabilitado cuando está en 0.\nBobby está activo en el modo Un solo jugador solo si esto está habilitado.\nRequiere volver a iniciar sesión para habilitar/deshabilitar.",
+  "Reduces the light levels in fake chunks so you can tell the difference from real ones.": "Reduce los niveles de luz en los bloques falsos para que puedas distinguir entre bloques reales y falsos.",
+  "Singleplayer Server View Distance": "Distancia de visión del servidor integrado",
+  "Taint Fake Chunks": "Modificar niveles de luz en bloques falsos",
+  "[Bobby] This world contains data from an old version of Minecraft. Run `/bobby upgrade` to upgrade it.": "[Bobby] Este mundo contiene datos de una versión antigua de Minecraft. Ejecuta `/bobby upgrade` para actualizarlo.",
+  "[Bobby] Upgraded %d of (estimated) %d chunks.": "[Bobby] Actualizados %d de (estimados) %d bloques.",
+  "[Bobby] Upgrading world data to current Minecraft version. This may take a few minutes.": "[Bobby] Actualizando los datos del mundo a la versión actual de Minecraft. Esto puede tardar unos minutos.",
+  "[Bobby] World data upgrade complete. Your old chunks should now be visible again.": "[Bobby] Actualización de datos del mundo completada. Tus bloques antiguos deberían ser visibles nuevamente.",
+  "[Bobby] Your fallback world contains data from an old version of Minecraft. Upgrade it from the \"Singleplayer\" menu using the \"Edit\" -> \"Optimize World\" option.": "Tu mundo de respaldo contiene datos de una versión antigua de Minecraft. Actualízalo desde el menú \"Un solo jugador\" usando la opción \"Editar\" -> \"Optimizar mundo\"."
+ }
+}

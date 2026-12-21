@@ -1,0 +1,30 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Arcane Battlemage": "Mago de batalla arcano",
+  "Arcane Wizard": "Mago de arcana",
+  "Archer": "Arquero",
+  "Bard": "Bardo",
+  "Blood Death Knight": "Caballero de la muerte de sangre",
+  "Deadeye": "Deadeye",
+  "Deathchill": "Deathchill",
+  "Defiance": "Defiance",
+  "Fire Battlemage": "Mago de batalla de fuego",
+  "Fire Wizard": "Mago de fuego",
+  "Forcemaster": "Forcemaster",
+  "Frost Battlemage": "Mago de batalla de escarcha",
+  "Frost Death Knight": "Caballero de la muerte de escarcha",
+  "Frost Wizard": "Mago de escarcha",
+  "Invoker": "Invoker",
+  "Paladin": "Paladín",
+  "Phoenix": "Fénix",
+  "Priest": "Sacerdote",
+  "Rogue": "Pícaro",
+  "Runic Echoes": "Runic Echoes",
+  "Tundra Hunter": "Cazador de la tundra",
+  "Unholy Death Knight": "Caballero de la muerte de la corrupción",
+  "Vengeance": "Vengeance",
+  "War Archer": "Arquero de guerra",
+  "Warrior": "Guerrero"
+ }
+}

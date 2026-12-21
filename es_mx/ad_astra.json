@@ -2,6 +2,8 @@
  "revisadas": {},
  "ia": {
   "%1$s became an ice cube whilst trying to escape %2$s": "%1$s se convirtió en un cubo de hielo mientras intentaba escapar de %2$s",
+  "%1$s lost their breath whilst trying to escape %2$s": "%1$s se quedó sin aliento mientras intentaba escapar de %2$s",
+  "%1$s melted under an active rocket whilst trying to escape %2$s": "%1$s se derritió bajo un cohete activo mientras intentaba escapar de %2$s",
   "%1$s was melted by acid rain whilst trying to escape %2$s": "%1$s fue derretido por la lluvia ácida mientras intentaba escapar de %2$s",
   "200 ticks = 10 seconds.": "200 ticks = 10 segundos.",
   "A crafting bench for rockets.": "Un banco de crafteo para cohetes.",
@@ -44,6 +46,7 @@
   "Etrionic blast furnace blasting energy per item": "Energía de fundición por ítem del Alto horno etriónico",
   "Extracts water from a source and distributes": "Extrae agua de una fuente y la distribuye",
   "Generates energy from the sun during the dat. Note that the energy generated is dependent on the planet.": "Genera energía del sol durante el día. Ten en cuenta que la energía generada depende del planeta.",
+  "Generates energy from the sun during the day. Note that the energy generated is dependent on the planet.": "Genera energía del sol durante el día. Ten en cuenta que la energía generada depende del planeta.",
   "How many blocks the distributor can distribute oxygen in. Be careful increasing this number, as it can reduce server performance significantly. If you are adamant about increasing this value, consider increasing the Oxygen Loader refresh ticks so the server is not constantly checking thousands of blocks.": "Cuántos bloques puede distribuir el distribuidor con oxígeno. Ten cuidado al aumentar este número, ya que puede reducir significativamente el rendimiento del servidor. Si estás decidido a aumentar este valor, considera aumentar los ticks de actualización del Cargador de oxígeno para que el servidor no esté comprobando constantemente miles de bloques.",
   "How often the oxygen loader checks if the structure is sealed. Performing this operation too often can kill server TPS, so be wary.": "Con qué frecuencia el cargador de oxígeno comprueba si la estructura está sellada. Realizar esta operación con demasiada frecuencia puede dañar el TPS del servidor, así que ten cuidado.",
   "How powerful the explosion should be when the vehicle has fallen.": "Qué tan potente debe ser la Explosión cuando el Vehículo haya caído.",

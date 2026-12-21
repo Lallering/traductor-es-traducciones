@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Grants a larger Hammer break radius at the cost of mining speed.": "Otorga un radio de rotura más grande al martillo, a costa de la velocidad de minería.",
+  "Whether an extended hitbox should show air blocks (or other blocks without hitboxes).": "¿Debe un hitbox extendido mostrar los bloques de aire (u otros bloques sin hitboxes)?",
+  "Whether block breaking should show animation on all blocks.": "¿Se debe mostrar la animación de destrucción en todos los bloques?",
+  "Whether each block in an extended hitbox should show its outline separately.": "¿Debe cada bloque en un hitbox extendido mostrar su contorno por separado?",
+  "Whether extended hitboxes should be disabled when the player is sneaking.": "¿Se deben desactivar los hitboxes extendidos cuando el jugador está agachado?",
+  "Whether extended hitboxes should be enabled for the appropriate tools.": "¿Se deben habilitar los hitboxes extendidos para las herramientas apropiadas?",
+  "Whether non-full blocks (stairs, slabs) should be represented by a full cube in extended hitboxes.": "¿Deben los bloques no completos (escaleras, losas) representarse como un cubo completo en los hitboxes extendidos?",
+  "Whether only a single block should be disabled when the player is sneaking.": "¿Se debe desactivar solo un bloque cuando el jugador está agachado?"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  " Water Vision": "Visión en agua",
+  "Decreases damage from magical damage sources": "Reduce el daño de fuentes mágicas",
+  "Detection Range": "Rango de detección",
+  "How far away mobs can detect you": "Distancia a la que los mobs pueden detectarte",
+  "Increases Damage when dealing critical hits": "Aumenta el daño al realizar golpes críticos",
+  "Increases chance for a high amount of drops on variable count drops": "Aumenta la probabilidad de obtener una gran cantidad de objetos al romper bloques con un número variable de objetos",
+  "Increases chance for drops that are not guaranteed": "Aumenta la probabilidad de obtener objetos que no están garantizados",
+  "Increases experience drops by blocks and kills": "Aumenta la experiencia obtenida al romper bloques y al matar",
+  "Increases jump height": "Aumenta la altura del salto",
+  "Increases the speed when mining blocks": "Aumenta la velocidad al extraer bloques",
+  "Increases the time before suffocating": "Aumenta el tiempo antes de asfixiarse",
+  "Influences the range where you pick up stuff around you": "Influye en el rango donde puedes recoger objetos a tu alrededor",
+  "Jump Height": "Altura de salto",
+  "Lung Capacity": "Capacidad pulmonar",
+  "Mining Speed": "Velocidad de minería"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "AE2 EMI Crafting Integration": "Integración de AE2 EMI Crafting",
+  "Allows for EMI to read the contents of the ME system": "Permite que EMI lea el contenido del sistema ME",
+  "Bill of Materials Sync": "Sincronización de la lista de materiales",
+  "Cannot craft using a ME Storage Terminal": "No se puede fabricar usando un Terminal de Almacenamiento ME",
+  "Charger": "Charger",
+  "EMI": "EMI",
+  "Entropy Manipulator": "Manipulador de entropía",
+  "Extra Mod Integrations": "Integraciones de mods adicionales",
+  "In-World Transformation": "Transformación en el mundo",
+  "Inscriber": "Prensa",
+  "Matter Condenser": "Condensador de materia",
+  "Mod Integration": "Integración de mods",
+  "P2P Tunnel Attunement": "Ajuste de túnel P2P",
+  "Removes ExMI AE2 recipes from being registered": "Elimina las recetas de AE2 de ExMI para que no se registren"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Artifact Level: %s": "Nivel del Artefacto: %s",
+  "Artifact Power: %s": "Poder del Artefacto: %s",
+  "Artifact Upgrade Points left: ": "Puntos de Mejora del Artefacto restantes: ",
+  "Artifact Upgrades": "Mejoras del artefacto",
+  "Congratulations! You have reached level %s!": "¡Felicidades! Has alcanzado el nivel %s.",
+  "Current Level: %s": "Nivel Actual: %s",
+  "Current Talent Points: %s": "Puntos de Talento Actuales: %s",
+  "Experience gain locked, continue Campaign to unlock": "Obtención de Experiencia bloqueada, continúa la Campaña para desbloquear.",
+  "Level %s": "Nivel %s",
+  "Maximum Level Reached": "Nivel máximo alcanzado",
+  "Next Talent Point awarded on level %s": "El siguiente Punto de Talento se otorgará en el nivel %s",
+  "Statistics": "Estadísticas",
+  "Talent Point awarded next level": "Punto de Talento otorgado al siguiente nivel",
+  "⚠ You are not gaining Leveling Experience because you must progress further in the campaign to unlock %s+ leveling.": "⚠ No estás obteniendo Experiencia de Nivel porque debes avanzar más en la campaña para desbloquear el nivel %s+."
+ }
+}

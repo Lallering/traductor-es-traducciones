@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   "%s category": "categoría %s",
+  "<Error from %s mod, plz report>": "<Error del mod %s, por favor reporta>",
   "<Error occurred, plz report to %s>": "<Error ocurrido, por favor reporta a %s>",
   "Accessibility": "Accesibilidad",
   "Advanced Tooltips": "Información avanzada",

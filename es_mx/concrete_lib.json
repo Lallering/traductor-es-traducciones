@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Concrete Setup": "Configuración de concreto",
+  "Set to false to disable mob spawning, lock time at noon and clear the weather.": "Establece en 'false' para desactivar la aparición de mobs, fijar la hora al mediodía y limpiar el clima."
+ }
+}

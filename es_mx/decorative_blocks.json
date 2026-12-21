@@ -1,12 +1,14 @@
 {
  "revisadas": {},
  "ia": {
+  "Bamboo Beam": "Viga de bambú",
   "Bamboo Palisade": "Empalizada de bambú",
   "Bamboo Seat": "Asiento de bambú",
   "Bamboo Support": "Soporte de bambú",
   "Cherry Beam": "Viga de cerezo",
   "Cherry Palisade": "Empalizada de cerezo",
   "Cherry Seat": "Asiento de cerezo",
-  "Cherry Support": "Soporte de cerezo"
+  "Cherry Support": "Soporte de cerezo",
+  "Press §lSHIFT§r for more info": "Presiona §lSHIFT§r para más información"
  }
 }

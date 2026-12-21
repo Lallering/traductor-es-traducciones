@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Apprentice": "Aprendiz",
+  "Expert": "Experto",
+  "Journeyman": "Oficial",
+  "Master": "Maestro",
+  "Novice": "Novato",
+  "Possible Enchantments": "Encantamientos posibles",
+  "Random Status Effects": "Efectos de estado aleatorios",
+  "Random Structure": "Estructura aleatoria",
+  "Randomly Colored": "Color aleatorio",
+  "Villager Trades": "Comercio con aldeanos",
+  "Wandering Trader": "Comerciante nómada"
+ }
+}
