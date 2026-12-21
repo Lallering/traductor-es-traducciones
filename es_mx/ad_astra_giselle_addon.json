@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory": "Permite respirar en las dimensiones de Ad Astra\nRequiere una 'Lata de oxígeno' en el inventario",
+  "Click: %1$s\nShift+Click: %2$s": "Haz clic: %1$s\nHaz clic con Shift: %2$s",
+  "Don't damage from acid rain in Ad Astra dimensions": "No recibir daño por lluvia ácida en las dimensiones de Ad Astra",
+  "Don't set fire to player in Ad Astra dimensions": "Evita que el jugador se prenda fuego en las dimensiones de Ad Astra",
+  "Normalize gravity like overworld in Ad Astra dimensions": "Normaliza la gravedad como en el mundo normal en las dimensiones de Ad Astra"
+ }
+}

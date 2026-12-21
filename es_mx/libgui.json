@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s slider: at %s between %s and %s": "Deslizador %s: en %s, entre %s y %s",
+  "%s tab": "Pestaña %s",
+  "Dark Mode": "Modo oscuro",
+  "Item slot %s out of %s": "Espacio para ítem %s de %s",
+  "LibGui Settings": "Configuración de LibGui",
+  "Move by dragging or with arrow keys": "Mover arrastrando o con las teclas de flecha",
+  "Off": "Desactivado",
+  "On": "Activado",
+  "Scroll bar": "Barra de desplazamiento",
+  "Slider: at %s between %s and %s": "Deslizador: en %s, entre %s y %s",
+  "Suggestion: %s": "Sugerencia: %s",
+  "Tab %s out of %s": "Pestaña %s de %s",
+  "Text field: %s": "Campo de texto: %s",
+  "Toggle button: %s": "Botón de alternar: %s",
+  "Toggle button: %s (%s)": "Botón de alternar: %s (%s)"
+ }
+}

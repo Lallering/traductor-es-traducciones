@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "'%s' is a built-in theme, pick another key": "'%s' es un tema predefinido, elige otra clave",
+  "Use lowercase letters, digits, _ - . only": "Usa solo letras minúsculas, números, _ y .-",
+  "[Simply Tooltips] Reloaded user themes and mappings from %s": "[Simply Tooltips] Recargando temas y mapeos de usuarios desde %s"
+ }
+}

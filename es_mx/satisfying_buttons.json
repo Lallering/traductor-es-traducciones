@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Animation Enabled": "Animación activada",
+  "Darken Button On Hover": "Oscurecer botón al pasar el ratón",
+  "Darken Color": "Oscurecer color del botón",
+  "Darken On Hover Time": "Tiempo de oscurecimiento al pasar el ratón",
+  "Fade In Vanilla Texture": "Desvanecer textura de la interfaz de usuario original",
+  "Fade In Vanilla Time": "Tiempo de desvanecimiento al pasar el ratón",
+  "Sound Enabled": "Sonido activado",
+  "Sound Pitch": "Tono del sonido",
+  "Sound Volume": "Volumen del sonido",
+  "Unhover Sound Enabled": "Sonido al quitar el ratón activado"
+ }
+}

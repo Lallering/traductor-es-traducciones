@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Material": "%s Material",
+  "All The Trims Config": "Configuración de All The Trims",
+  "Any Armour": "Cualquier armadura",
+  "Any Material": "Cualquier material",
+  "Any Trim Template": "Cualquier plantilla de adorno",
+  "Any Trimmed Armour": "Cualquier armadura adornada",
+  "Armour Trimming": "Adornos para armaduras",
+  "Debug": "Depuración",
+  "General": "General",
+  "General Settings": "Configuración general",
+  "Main": "Principal",
+  "Main Settings": "Configuración principal",
+  "My Website": "Mi sitio web",
+  "Toggle Debug mode": "Activar modo de depuración",
+  "When enabled, debug files will be generated in the game folder": "Cuando está activado, se generarán archivos de depuración en la carpeta del juego",
+  "§cRequires Elytra Trims to render trim": "§cRequiere Adornos para Alas para mostrar el adorno",
+  "§cRequires a restart and to join a world to generate the debug files": "§cRequiere un reinicio y unirse a un mundo para generar los archivos de depuración"
+ }
+}

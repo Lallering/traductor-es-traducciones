@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s can have a maximum temperature of %d": "%s puede tener una temperatura máxima de %d",
+  "%s can have a minimum temperature of %d": "%s puede tener una temperatura mínima de %d",
+  "Added %d temperature to %d entities": "Se agregó %d de temperatura a %d entidades",
+  "Added %d temperature to %s (now %d)": "Se agregó %d de temperatura a %s (ahora %d)",
+  "Controller logged to console": "Controlador registrado en la consola",
+  "Frost Resistance": "Resistencia al frío",
+  "Heat Resistance": "Resistencia al calor",
+  "Maximum Temperature": "Temperatura máxima",
+  "Minimum Temperature": "Temperatura mínima",
+  "Removed %d temperature from %d entities": "Se removió %d de temperatura de %d entidades",
+  "Removed %d temperature from %s (now %d)": "Se removió %d de temperatura de %s (ahora %d)",
+  "Set the temperature of %s entities to %d": "Se estableció la temperatura de %s entidades a %d",
+  "Set the temperature of %s to %d": "Se estableció la temperatura de %s a %d",
+  "Target is not a living entity!": "¡La entidad objetivo no es una entidad viva!",
+  "The current temperature of %s is %d": "La temperatura actual de %s es %d",
+  "The passive temperature change at %s, %s, %s (%s) is %s": "El cambio de temperatura pasivo en %s, %s, %s (%s) es %s",
+  "The temperature at %s, %s, %s (%s) is %s°%s": "La temperatura en %s, %s, %s (%s) es %s°%s",
+  "The temperature scale of %s is %d": "La escala de temperatura de %s es %d"
+ }
+}

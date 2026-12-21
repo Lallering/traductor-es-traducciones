@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a stonecutter to the backpack": "Añade un cortapiedras a la mochila",
+  "Adds an anvil to the backpack.": "Añade un yunque a la mochila.",
+  "Allow Hotbar Scrolling": "Permitir desplazamiento de la barra de herramientas",
+  "Anvil": "Yunque",
+  "Anvil Upgrade": "Mejora para yunque",
+  "Can break like a regular anvil, returns a Blank Upgrade when destroyed": "Se puede romper como un yunque normal, devuelve una Mejora de mochila al destruirse.",
+  "Display Empty Slots": "Mostrar espacios vacíos",
+  "Enable Anvil Upgrade": "Activar mejora para yunque",
+  "Enable Stonecutter Upgrade": "Activar mejora para cortapiedras",
+  "Explosion Resistant": "Resistente a explosiones",
+  "Fire Resistant": "Resistencia al fuego",
+  "Never Despawn": "No desaparece",
+  "Stonecutter": "Cortapiedras",
+  "Stonecutter Upgrade": "Mejora para cortapiedras"
+ }
+}

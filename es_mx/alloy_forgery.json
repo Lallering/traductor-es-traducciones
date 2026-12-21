@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Copper Ores": "Minerales de cobre",
+  "Gold Ores": "Minerales de oro",
+  "Iron Ores": "Minerales de hierro",
+  "Raw Copper Ore Blocks": "Bloques de mineral de cobre en bruto",
+  "Raw Gold Ore Blocks": "Bloques de mineral de oro en bruto",
+  "Raw Iron Ore Blocks": "Bloques de mineral de hierro en bruto",
+  "This recipe requires a Forge Controller of Tier %d": "Esta receta requiere un Controlador de Forja de Nivel %d"
+ }
+}

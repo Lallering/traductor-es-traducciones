@@ -7776,6 +7776,16 @@
    "revisadas": 0,
    "ia": 22
   },
+  "es_mx/@guideme__ae2__ae2guide.json": {
+   "hash": "2531c7204c72b772",
+   "revisadas": 0,
+   "ia": 996
+  },
+  "es_mx/@guideme__extendedae__ae2guide.json": {
+   "hash": "064ccab771c3a39b",
+   "revisadas": 0,
+   "ia": 152
+  },
   "es_mx/@manual__advancedtfctech__manual.json": {
    "hash": "42a84236ef28d19e",
    "revisadas": 0,
@@ -7806,6 +7816,11 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/@patchouli__adventurez__adventurez.json": {
+   "hash": "5a09a282ce63a54b",
+   "revisadas": 0,
+   "ia": 101
+  },
   "es_mx/@patchouli__alekiships__rowboat.json": {
    "hash": "b2b69452b5d6e48e",
    "revisadas": 0,
@@ -7816,15 +7831,60 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/@patchouli__archon__grimoire.json": {
+   "hash": "132ba4ec60f37026",
+   "revisadas": 0,
+   "ia": 176
+  },
+  "es_mx/@patchouli__botania__lexicon.json": {
+   "hash": "794a761266246fa1",
+   "revisadas": 0,
+   "ia": 22
+  },
   "es_mx/@patchouli__chococraft__chocopedia.json": {
    "hash": "8b6d03cc15e7487d",
    "revisadas": 0,
    "ia": 10
   },
+  "es_mx/@patchouli__croptopia__guide.json": {
+   "hash": "6798c3376a8015ff",
+   "revisadas": 0,
+   "ia": 307
+  },
   "es_mx/@patchouli__dynamictrees__guide.json": {
    "hash": "0e88075f2fb5bb08",
    "revisadas": 0,
    "ia": 59
+  },
+  "es_mx/@patchouli__enchanted__brewing.json": {
+   "hash": "3b5ee879f03de4f4",
+   "revisadas": 0,
+   "ia": 44
+  },
+  "es_mx/@patchouli__enchanted__circle_magic.json": {
+   "hash": "bb5b7b89432ddd0f",
+   "revisadas": 0,
+   "ia": 82
+  },
+  "es_mx/@patchouli__enchanted__extraction.json": {
+   "hash": "1d57843d6da5bb70",
+   "revisadas": 0,
+   "ia": 33
+  },
+  "es_mx/@patchouli__enchanted__getting_started.json": {
+   "hash": "8973deeb0bb1dbf9",
+   "revisadas": 0,
+   "ia": 46
+  },
+  "es_mx/@patchouli__enchanted__herbology.json": {
+   "hash": "46ce5446ea9a4c93",
+   "revisadas": 0,
+   "ia": 33
+  },
+  "es_mx/@patchouli__enchanted__poppetry.json": {
+   "hash": "95e7336525674d65",
+   "revisadas": 0,
+   "ia": 38
   },
   "es_mx/@patchouli__irons_spellbooks__iss_guide_book.json": {
    "hash": "5390bb8a579e6fde",
@@ -7835,6 +7895,16 @@
    "hash": "4a7ede79cd19b37f",
    "revisadas": 0,
    "ia": 1306
+  },
+  "es_mx/@patchouli__modern_industrialization__book.json": {
+   "hash": "7f7c8e412c846164",
+   "revisadas": 0,
+   "ia": 141
+  },
+  "es_mx/@patchouli__mythicmounts__mythical_mounts.json": {
+   "hash": "3632155f70a4665f",
+   "revisadas": 0,
+   "ia": 78
   },
   "es_mx/@patchouli__pneumaticcraft__book.json": {
    "hash": "3fdf581ed8124e82",
@@ -7866,15 +7936,35 @@
    "revisadas": 0,
    "ia": 559
   },
-  "es_mx/ad_astra.json": {
-   "hash": "d7766a68280659d2",
+  "es_mx/@patchouli__zenith__chronicle.json": {
+   "hash": "98ed9eaaa05a0f76",
    "revisadas": 0,
-   "ia": 107
+   "ia": 474
+  },
+  "es_mx/a_overrides.json": {
+   "hash": "9b072fb3941537d4",
+   "revisadas": 0,
+   "ia": 22
+  },
+  "es_mx/ad_astra.json": {
+   "hash": "d3e7e1e602084033",
+   "revisadas": 0,
+   "ia": 110
+  },
+  "es_mx/ad_astra_giselle_addon.json": {
+   "hash": "0b37e98af3d3e556",
+   "revisadas": 0,
+   "ia": 5
   },
   "es_mx/adchimneys.json": {
    "hash": "cbb9558d77e14cdf",
    "revisadas": 0,
    "ia": 13
+  },
+  "es_mx/additionalentityattributes.json": {
+   "hash": "c2f82024ab7238c6",
+   "revisadas": 0,
+   "ia": 15
   },
   "es_mx/additionalplacements.json": {
    "hash": "6b8e44f864f26e61",
@@ -7905,6 +7995,21 @@
    "hash": "fe7d678d261cf641",
    "revisadas": 0,
    "ia": 37
+  },
+  "es_mx/adventurez.json": {
+   "hash": "68edd6082c0d7312",
+   "revisadas": 0,
+   "ia": 2
+  },
+  "es_mx/ae2-emi-crafting.json": {
+   "hash": "7b99ad7133ad6f07",
+   "revisadas": 0,
+   "ia": 14
+  },
+  "es_mx/ae2.json": {
+   "hash": "d7b7032778afbdce",
+   "revisadas": 0,
+   "ia": 31
   },
   "es_mx/aether.json": {
    "hash": "ff8b6b7b794d1559",
@@ -7971,6 +8076,26 @@
    "revisadas": 0,
    "ia": 100
   },
+  "es_mx/alloy_forgery.json": {
+   "hash": "ce6abcf301bc9e2d",
+   "revisadas": 0,
+   "ia": 7
+  },
+  "es_mx/allthetrims.json": {
+   "hash": "9ac4880afbdd4f3a",
+   "revisadas": 0,
+   "ia": 17
+  },
+  "es_mx/amecs_key_modifiers.json": {
+   "hash": "101549edd9295988",
+   "revisadas": 0,
+   "ia": 8
+  },
+  "es_mx/amecs_mouse_inputs.json": {
+   "hash": "62343d6a73129452",
+   "revisadas": 0,
+   "ia": 4
+  },
   "es_mx/amecsapi.json": {
    "hash": "2b1006e743eacf46",
    "revisadas": 0,
@@ -7981,10 +8106,20 @@
    "revisadas": 0,
    "ia": 4
   },
+  "es_mx/animal_feeding_trough.json": {
+   "hash": "aec80fb1828a32c0",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/animaltrap.json": {
    "hash": "8d1b3c2fcc88ca27",
    "revisadas": 0,
    "ia": 28
+  },
+  "es_mx/appbot.json": {
+   "hash": "f79f1172f1d4f7c2",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/aquaculture.json": {
    "hash": "381d40857615f496",
@@ -7995,6 +8130,21 @@
    "hash": "7e44afd873b1ea0c",
    "revisadas": 0,
    "ia": 203
+  },
+  "es_mx/archers.json": {
+   "hash": "131394fe7370b5c4",
+   "revisadas": 0,
+   "ia": 10
+  },
+  "es_mx/archers_expansion.json": {
+   "hash": "e72542bbbf85fbe7",
+   "revisadas": 0,
+   "ia": 2
+  },
+  "es_mx/archon.json": {
+   "hash": "317d4ad67095dc0d",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/artisanal.json": {
    "hash": "742aaf2659c2b901",
@@ -8046,15 +8196,20 @@
    "revisadas": 0,
    "ia": 3
   },
-  "es_mx/barteringstation.json": {
-   "hash": "bbb80e743b85da06",
+  "es_mx/bards_rpg.json": {
+   "hash": "fbf04552d9971fd6",
    "revisadas": 0,
-   "ia": 2
+   "ia": 131
+  },
+  "es_mx/barteringstation.json": {
+   "hash": "1455b9977fa7e89b",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/bcc.json": {
-   "hash": "ce3609efb8ff3f14",
+   "hash": "0d0dec481f935e5c",
    "revisadas": 0,
-   "ia": 2
+   "ia": 4
   },
   "es_mx/bclib.json": {
    "hash": "4a106272217b6d50",
@@ -8081,6 +8236,11 @@
    "revisadas": 0,
    "ia": 223
   },
+  "es_mx/better-trim-tooltips.json": {
+   "hash": "5ae2a313cae937e4",
+   "revisadas": 0,
+   "ia": 10
+  },
   "es_mx/betterarcheology.json": {
    "hash": "e1177369730a7aac",
    "revisadas": 0,
@@ -8097,9 +8257,9 @@
    "ia": 4
   },
   "es_mx/betterend.json": {
-   "hash": "50af19a06e192956",
+   "hash": "3dd6be560c1abce0",
    "revisadas": 0,
-   "ia": 247
+   "ia": 248
   },
   "es_mx/betterendisland.json": {
    "hash": "b15e8feffadf23e2",
@@ -8142,9 +8302,9 @@
    "ia": 1
   },
   "es_mx/betternether.json": {
-   "hash": "17f2c96e52e44be4",
+   "hash": "9ae2cda4a02a4dde",
    "revisadas": 0,
-   "ia": 925
+   "ia": 962
   },
   "es_mx/betteroceanmonuments.json": {
    "hash": "377581d3246a48e4",
@@ -8155,6 +8315,11 @@
    "hash": "029661de9890e8e1",
    "revisadas": 0,
    "ia": 6
+  },
+  "es_mx/bettertrims.json": {
+   "hash": "890ea26196dde168",
+   "revisadas": 0,
+   "ia": 198
   },
   "es_mx/betterwitchhuts.json": {
    "hash": "e115d88622548aa4",
@@ -8191,6 +8356,16 @@
    "revisadas": 0,
    "ia": 14
   },
+  "es_mx/boatiview.json": {
+   "hash": "ac6c3e845742874f",
+   "revisadas": 0,
+   "ia": 2
+  },
+  "es_mx/bobby.json": {
+   "hash": "c09509c24ee3b96c",
+   "revisadas": 0,
+   "ia": 20
+  },
   "es_mx/bookshelf.json": {
    "hash": "e457864afab05157",
    "revisadas": 0,
@@ -8210,6 +8385,11 @@
    "hash": "41baef21b260d39d",
    "revisadas": 0,
    "ia": 125
+  },
+  "es_mx/botania.json": {
+   "hash": "19999e4a9748f55c",
+   "revisadas": 0,
+   "ia": 723
   },
   "es_mx/bountiful.json": {
    "hash": "d214f750c2f0c17f",
@@ -8231,6 +8411,11 @@
    "revisadas": 0,
    "ia": 7
   },
+  "es_mx/buildguide.json": {
+   "hash": "a240063dead108a3",
+   "revisadas": 0,
+   "ia": 79
+  },
   "es_mx/bundle.json": {
    "hash": "f00df9c2e8c5108e",
    "revisadas": 0,
@@ -8250,6 +8435,11 @@
    "hash": "b7f63925b2d27e23",
    "revisadas": 0,
    "ia": 20
+  },
+  "es_mx/bwncr.json": {
+   "hash": "2f167ffa919e6bc1",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/bygonenether.json": {
    "hash": "2258601bb0094754",
@@ -8391,6 +8581,11 @@
    "revisadas": 0,
    "ia": 16
   },
+  "es_mx/citresewn-defaults.json": {
+   "hash": "aacbde63064d5780",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/citresewn.json": {
    "hash": "c0cce6f5a8cf2650",
    "revisadas": 0,
@@ -8401,6 +8596,11 @@
    "revisadas": 0,
    "ia": 159
   },
+  "es_mx/class_nametags.json": {
+   "hash": "226a7337b0150ca7",
+   "revisadas": 0,
+   "ia": 25
+  },
   "es_mx/cleanview.json": {
    "hash": "ad6dacfc1590c29d",
    "revisadas": 0,
@@ -8410,6 +8610,11 @@
    "hash": "9ce6779b9682415a",
    "revisadas": 0,
    "ia": 193
+  },
+  "es_mx/cloth-config2.json": {
+   "hash": "e3f25654524b94e8",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/cold_sweat.json": {
    "hash": "aa5aca9cc0139636",
@@ -8422,9 +8627,14 @@
    "ia": 85
   },
   "es_mx/colorwheel.json": {
-   "hash": "88e10cc64d7b283e",
+   "hash": "81217575102ce16e",
    "revisadas": 0,
-   "ia": 22
+   "ia": 23
+  },
+  "es_mx/combatroll.json": {
+   "hash": "32e53919046e3512",
+   "revisadas": 0,
+   "ia": 4
   },
   "es_mx/comforts.json": {
    "hash": "ff60af881fd704b2",
@@ -8440,6 +8650,16 @@
    "hash": "1dc583356c7b8086",
    "revisadas": 0,
    "ia": 44
+  },
+  "es_mx/concrete_lib.json": {
+   "hash": "8316458faa31a1c5",
+   "revisadas": 0,
+   "ia": 2
+  },
+  "es_mx/configuration.json": {
+   "hash": "99e713d3fd719bad",
+   "revisadas": 0,
+   "ia": 21
   },
   "es_mx/configured.json": {
    "hash": "f2e80e422504225e",
@@ -8465,6 +8685,11 @@
    "hash": "cd54c4bfc2b3fe07",
    "revisadas": 0,
    "ia": 196
+  },
+  "es_mx/convenientdecor.json": {
+   "hash": "bfbf41ea449d0177",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/cookyourfood.json": {
    "hash": "2492375fb9cd7d60",
@@ -8522,9 +8747,9 @@
    "ia": 2
   },
   "es_mx/create.json": {
-   "hash": "85e2a8638f01c516",
+   "hash": "b304b2c0f2da54e9",
    "revisadas": 0,
-   "ia": 170
+   "ia": 230
   },
   "es_mx/create_hc.json": {
    "hash": "33a470328e1bcdc5",
@@ -8551,6 +8776,11 @@
    "revisadas": 0,
    "ia": 37
   },
+  "es_mx/create_questing.json": {
+   "hash": "2e23b57fc0ef1d75",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/create_sa.json": {
    "hash": "e972d52775f94bd3",
    "revisadas": 0,
@@ -8565,6 +8795,11 @@
    "hash": "adfedeb604448b3f",
    "revisadas": 0,
    "ia": 270
+  },
+  "es_mx/createestrogen.json": {
+   "hash": "85aad0822e51c1bb",
+   "revisadas": 0,
+   "ia": 15
   },
   "es_mx/createhorsepower.json": {
    "hash": "4ec21b0388706950",
@@ -8616,6 +8851,11 @@
    "revisadas": 0,
    "ia": 84
   },
+  "es_mx/croptopia.json": {
+   "hash": "a406c5a01ce7bd49",
+   "revisadas": 0,
+   "ia": 101
+  },
   "es_mx/cull-less-leaves.json": {
    "hash": "e040ea37efcf73ac",
    "revisadas": 0,
@@ -8631,10 +8871,20 @@
    "revisadas": 0,
    "ia": 10
   },
+  "es_mx/custom-tooltip-api.json": {
+   "hash": "43d753e2aaf80120",
+   "revisadas": 0,
+   "ia": 10
+  },
   "es_mx/custom_glow_enchantment_outline.json": {
    "hash": "081ffebaedd1a9ac",
    "revisadas": 0,
    "ia": 37
+  },
+  "es_mx/cynosure.json": {
+   "hash": "f0e496e18cbd2c6f",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/darkerdepths.json": {
    "hash": "47ee786e3fc20fcb",
@@ -8651,10 +8901,30 @@
    "revisadas": 0,
    "ia": 15
   },
+  "es_mx/darkpaintings.json": {
+   "hash": "f917ffdbabdb35f4",
+   "revisadas": 0,
+   "ia": 63
+  },
+  "es_mx/darkutils.json": {
+   "hash": "63686fc7576ef9ee",
+   "revisadas": 0,
+   "ia": 8
+  },
+  "es_mx/dawn.json": {
+   "hash": "1287b471e802ee74",
+   "revisadas": 0,
+   "ia": 31
+  },
   "es_mx/day_counter.json": {
    "hash": "21402aff83c257af",
    "revisadas": 0,
    "ia": 15
+  },
+  "es_mx/death_knights.json": {
+   "hash": "ddc1e61f08b74dfd",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/deathcounter.json": {
    "hash": "a2ac841194607a91",
@@ -8666,15 +8936,20 @@
    "revisadas": 0,
    "ia": 47
   },
+  "es_mx/debugify.json": {
+   "hash": "882b5e4093fdb01a",
+   "revisadas": 0,
+   "ia": 53
+  },
   "es_mx/decay_2012.json": {
    "hash": "78fddb3f3c2babc9",
    "revisadas": 0,
    "ia": 2
   },
   "es_mx/decorative_blocks.json": {
-   "hash": "b6f7499a32c2ce94",
+   "hash": "05b7fb64718eff4e",
    "revisadas": 0,
-   "ia": 7
+   "ia": 9
   },
   "es_mx/decursio_stages.json": {
    "hash": "b7c1917a7283de21",
@@ -8706,6 +8981,11 @@
    "revisadas": 0,
    "ia": 174
   },
+  "es_mx/derelict.json": {
+   "hash": "252c0ba34c3a8b79",
+   "revisadas": 0,
+   "ia": 235
+  },
   "es_mx/despawntweaks.json": {
    "hash": "fbd1cb47a19012de",
    "revisadas": 0,
@@ -8713,6 +8993,11 @@
   },
   "es_mx/diagonalwallfix.json": {
    "hash": "cf0c85b2f9a2450f",
+   "revisadas": 0,
+   "ia": 4
+  },
+  "es_mx/disable_lightning_render.json": {
+   "hash": "1a81b9352c6b5975",
    "revisadas": 0,
    "ia": 4
   },
@@ -8731,6 +9016,11 @@
    "revisadas": 0,
    "ia": 3
   },
+  "es_mx/do_a_barrel_roll.json": {
+   "hash": "ddf78d75a20d11fd",
+   "revisadas": 0,
+   "ia": 9
+  },
   "es_mx/doapi.json": {
    "hash": "2f603b971c3a236c",
    "revisadas": 0,
@@ -8745,6 +9035,11 @@
    "hash": "716a19a028b9494b",
    "revisadas": 0,
    "ia": 5
+  },
+  "es_mx/dragonfight.json": {
+   "hash": "e7928e52dd1c857f",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/dragonfinder.json": {
    "hash": "039ed6675854095f",
@@ -8770,6 +9065,11 @@
    "hash": "8aa34222f20d6bcb",
    "revisadas": 0,
    "ia": 6
+  },
+  "es_mx/dreadtide_restored.json": {
+   "hash": "af896df07df432cb",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/drippyloadingscreen.json": {
    "hash": "7cd89b0c81ab2532",
@@ -8806,6 +9106,11 @@
    "revisadas": 0,
    "ia": 82
   },
+  "es_mx/dynamic_resource_bars.json": {
+   "hash": "d5a43151095247f1",
+   "revisadas": 0,
+   "ia": 98
+  },
   "es_mx/dynamictrees.json": {
    "hash": "f9e2f1952cd2fb92",
    "revisadas": 0,
@@ -8831,10 +9136,20 @@
    "revisadas": 0,
    "ia": 263
   },
+  "es_mx/effect_limiter.json": {
+   "hash": "0a175be4ebb1799c",
+   "revisadas": 0,
+   "ia": 36
+  },
   "es_mx/elcamas.json": {
    "hash": "a41c6099e9b5eb02",
    "revisadas": 0,
    "ia": 7
+  },
+  "es_mx/eldritch_end.json": {
+   "hash": "7bba42e67e7d16ac",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/elenaidodge2.json": {
    "hash": "95dbd2b038b4ae8c",
@@ -8850,6 +9165,36 @@
    "hash": "453e5b1b456fd6da",
    "revisadas": 0,
    "ia": 4
+  },
+  "es_mx/emi_letsdo_compat.json": {
+   "hash": "720aca2e99a6ff52",
+   "revisadas": 0,
+   "ia": 25
+  },
+  "es_mx/emi_loot.json": {
+   "hash": "cc210ac9ffe18f04",
+   "revisadas": 0,
+   "ia": 6
+  },
+  "es_mx/emicompat.json": {
+   "hash": "df9538e23e906972",
+   "revisadas": 0,
+   "ia": 36
+  },
+  "es_mx/emiffect.json": {
+   "hash": "913db71ecef6a445",
+   "revisadas": 0,
+   "ia": 41
+  },
+  "es_mx/emitrades.json": {
+   "hash": "196f9202fcf2fe80",
+   "revisadas": 0,
+   "ia": 11
+  },
+  "es_mx/enchanted.json": {
+   "hash": "88a6d878ca376fa8",
+   "revisadas": 0,
+   "ia": 203
   },
   "es_mx/enchanted_fishing_line.json": {
    "hash": "1c016e9ce8f2164c",
@@ -8876,15 +9221,20 @@
    "revisadas": 0,
    "ia": 40
   },
+  "es_mx/ends_delight.json": {
+   "hash": "58c7bb318efcc3f0",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/enlightened_end.json": {
    "hash": "8128a9c899c4e76b",
    "revisadas": 0,
    "ia": 121
   },
   "es_mx/entity_model_features.json": {
-   "hash": "61e1a9fbc9a00547",
+   "hash": "7534486d4f4a2835",
    "revisadas": 0,
-   "ia": 224
+   "ia": 225
   },
   "es_mx/entity_texture_features.json": {
    "hash": "7ba95a0a6db0c6e2",
@@ -8900,6 +9250,16 @@
    "hash": "e18bc3e87084897e",
    "revisadas": 0,
    "ia": 42
+  },
+  "es_mx/estrogen.json": {
+   "hash": "f1279bd6e73fba70",
+   "revisadas": 0,
+   "ia": 51
+  },
+  "es_mx/eternal_attributes.json": {
+   "hash": "cccad196a8d48487",
+   "revisadas": 0,
+   "ia": 11
   },
   "es_mx/euphoria_patcher.json": {
    "hash": "6954cfa2bf4a45d0",
@@ -8931,6 +9291,11 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/extra-mod-integrations.json": {
+   "hash": "461853f7f9338fff",
+   "revisadas": 0,
+   "ia": 694
+  },
   "es_mx/extra_compat.json": {
    "hash": "d954d6be96e370f4",
    "revisadas": 0,
@@ -8945,6 +9310,11 @@
    "hash": "783c277a7329245a",
    "revisadas": 0,
    "ia": 14
+  },
+  "es_mx/extraspellattributes.json": {
+   "hash": "8e107518dfd216f3",
+   "revisadas": 0,
+   "ia": 43
   },
   "es_mx/extrastorage.json": {
    "hash": "e4d53735995211af",
@@ -8971,6 +9341,16 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/fakerlib.json": {
+   "hash": "59efb24ae3580598",
+   "revisadas": 0,
+   "ia": 10
+  },
+  "es_mx/fallingleaves.json": {
+   "hash": "b5a9c736b44a30b9",
+   "revisadas": 0,
+   "ia": 15
+  },
   "es_mx/fallingtree.json": {
    "hash": "6c05b80663d06fe1",
    "revisadas": 0,
@@ -8992,9 +9372,14 @@
    "ia": 195
   },
   "es_mx/farmersdelight.json": {
-   "hash": "60a8cb53c3811abe",
+   "hash": "218deaa4df614ae1",
    "revisadas": 0,
-   "ia": 139
+   "ia": 251
+  },
+  "es_mx/farmersknives.json": {
+   "hash": "0b71614a232d81ca",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/farmersrespite.json": {
    "hash": "6d5465793a28dbc5",
@@ -9051,6 +9436,11 @@
    "revisadas": 0,
    "ia": 12
   },
+  "es_mx/forcemaster_rpg.json": {
+   "hash": "e5d3a18bc41c9d6f",
+   "revisadas": 0,
+   "ia": 51
+  },
   "es_mx/forge.json": {
    "hash": "293fd7e318b61072",
    "revisadas": 0,
@@ -9072,9 +9462,9 @@
    "ia": 9
   },
   "es_mx/fragmentum.json": {
-   "hash": "6baaed081af4fca1",
+   "hash": "9ee6c8d269d4d506",
    "revisadas": 0,
-   "ia": 1
+   "ia": 3
   },
   "es_mx/framework.json": {
    "hash": "89df39e3120720c7",
@@ -9101,6 +9491,11 @@
    "revisadas": 0,
    "ia": 43
   },
+  "es_mx/ftbquesttransl.json": {
+   "hash": "84d895aa6a235f96",
+   "revisadas": 0,
+   "ia": 71
+  },
   "es_mx/ftbteams.json": {
    "hash": "38af96349f5f8044",
    "revisadas": 0,
@@ -9110,6 +9505,11 @@
    "hash": "335ee0da3ae4042a",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_mx/fwaystones.json": {
+   "hash": "1eb0fdf42e47fcea",
+   "revisadas": 0,
+   "ia": 130
   },
   "es_mx/fzzy_config.json": {
    "hash": "9f25691040e6aeaa",
@@ -9146,6 +9546,11 @@
    "revisadas": 0,
    "ia": 69
   },
+  "es_mx/gimm1q.json": {
+   "hash": "cf28af820d31b73f",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/glow_up.json": {
    "hash": "6c0edc0c05d5bd1a",
    "revisadas": 0,
@@ -9165,6 +9570,11 @@
    "hash": "c2840484dd43a40b",
    "revisadas": 0,
    "ia": 67
+  },
+  "es_mx/grassoverhaul.json": {
+   "hash": "9117f644b63dde87",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/graveyard.json": {
    "hash": "f14ce11483a46e0e",
@@ -9210,6 +9620,11 @@
    "hash": "0b03b67177b208c0",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_mx/herbalbrews.json": {
+   "hash": "0cebec152d090f0a",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/hideuimod.json": {
    "hash": "9e6ad6cfe189ab82",
@@ -9260,6 +9675,11 @@
    "hash": "c99b1ffcebb79c61",
    "revisadas": 0,
    "ia": 5
+  },
+  "es_mx/idwtialsimmoedm.json": {
+   "hash": "23d93372169df980",
+   "revisadas": 0,
+   "ia": 40
   },
   "es_mx/illager_additions.json": {
    "hash": "9aa168f5c6980f36",
@@ -9316,6 +9736,11 @@
    "revisadas": 0,
    "ia": 74
   },
+  "es_mx/integrated_stronghold.json": {
+   "hash": "bbc3ebd22ba409cf",
+   "revisadas": 0,
+   "ia": 5
+  },
   "es_mx/inventory_free.json": {
    "hash": "56deac0542274da2",
    "revisadas": 0,
@@ -9325,6 +9750,11 @@
    "hash": "506271cb55825e8c",
    "revisadas": 0,
    "ia": 33
+  },
+  "es_mx/inventorysorter.json": {
+   "hash": "406ceb178eb6fdc0",
+   "revisadas": 0,
+   "ia": 47
   },
   "es_mx/invmove.json": {
    "hash": "b404d5fb034d352d",
@@ -9336,10 +9766,15 @@
    "revisadas": 0,
    "ia": 13
   },
-  "es_mx/iris.json": {
-   "hash": "a644ca2ff033957b",
+  "es_mx/invoke.json": {
+   "hash": "dc66c708b4fb0357",
    "revisadas": 0,
-   "ia": 8
+   "ia": 134
+  },
+  "es_mx/iris.json": {
+   "hash": "f12d8b46b2aa59b9",
+   "revisadas": 0,
+   "ia": 9
   },
   "es_mx/ironchest.json": {
    "hash": "792d67d668b5c91d",
@@ -9367,14 +9802,24 @@
    "ia": 3
   },
   "es_mx/jade.json": {
-   "hash": "b880bea3b9feacaf",
+   "hash": "8481ed7337a43099",
    "revisadas": 0,
-   "ia": 250
+   "ia": 251
   },
   "es_mx/jadeaddons.json": {
    "hash": "e0be739e5e745259",
    "revisadas": 0,
    "ia": 32
+  },
+  "es_mx/jamlib.json": {
+   "hash": "a880c9e775fc1375",
+   "revisadas": 0,
+   "ia": 6
+  },
+  "es_mx/jankson.json": {
+   "hash": "b97be62ede236d0f",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/jei.json": {
    "hash": "42ac2036e34ec968",
@@ -9411,6 +9856,16 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/justenoughstructures.json": {
+   "hash": "48ea10aefd15dae9",
+   "revisadas": 0,
+   "ia": 858
+  },
+  "es_mx/justhammers.json": {
+   "hash": "fd40c90538f75216",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/justzoom.json": {
    "hash": "1861d715a9619819",
    "revisadas": 0,
@@ -9420,6 +9875,11 @@
    "hash": "39d56687ea2e08bf",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_mx/kittyconfig.json": {
+   "hash": "6a77d946581650c0",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/kiwi.json": {
    "hash": "96eea0dfd96070fd",
@@ -9441,15 +9901,35 @@
    "revisadas": 0,
    "ia": 2
   },
+  "es_mx/ktnilcks.json": {
+   "hash": "2deefebbb68dce3a",
+   "revisadas": 0,
+   "ia": 26
+  },
   "es_mx/kubejs.json": {
    "hash": "8255ddeaba5617cd",
    "revisadas": 0,
    "ia": 242
   },
+  "es_mx/kyrptconfig.json": {
+   "hash": "0324c019e8f0a6c3",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/l2library.json": {
    "hash": "1c5c867b5ef50ec4",
    "revisadas": 0,
    "ia": 3
+  },
+  "es_mx/lambdynlights.json": {
+   "hash": "80e7d8f29e30e5ca",
+   "revisadas": 0,
+   "ia": 6
+  },
+  "es_mx/lavender.json": {
+   "hash": "7e0e5e5a376cc446",
+   "revisadas": 0,
+   "ia": 11
   },
   "es_mx/leaderboards.json": {
    "hash": "7b74ae6ac1c1d9e7",
@@ -9516,6 +9996,11 @@
    "revisadas": 0,
    "ia": 3
   },
+  "es_mx/libgui.json": {
+   "hash": "aefd2e54f0103906",
+   "revisadas": 0,
+   "ia": 15
+  },
   "es_mx/library_of_exile.json": {
    "hash": "08a48850f85554cc",
    "revisadas": 0,
@@ -9530,6 +10015,11 @@
    "hash": "6aed85cb4c24d015",
    "revisadas": 0,
    "ia": 10
+  },
+  "es_mx/libz.json": {
+   "hash": "7c7861bc64a3e32f",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/lionfishapi.json": {
    "hash": "491c771999a6065e",
@@ -9580,6 +10070,16 @@
    "hash": "3e85e0243a92c4d1",
    "revisadas": 0,
    "ia": 86
+  },
+  "es_mx/magic_resistance.json": {
+   "hash": "c5f7fcdf238600c5",
+   "revisadas": 0,
+   "ia": 1
+  },
+  "es_mx/magna.json": {
+   "hash": "6d8140f948bdf854",
+   "revisadas": 0,
+   "ia": 8
   },
   "es_mx/magnumtorch.json": {
    "hash": "96a70eb5544c96c5",
@@ -9681,6 +10181,11 @@
    "revisadas": 0,
    "ia": 404
   },
+  "es_mx/mcda.json": {
+   "hash": "74082a313db5df6e",
+   "revisadas": 0,
+   "ia": 26
+  },
   "es_mx/mcw_tfc_aio.json": {
    "hash": "e362da536f17998c",
    "revisadas": 0,
@@ -9706,15 +10211,25 @@
    "revisadas": 0,
    "ia": 8
   },
-  "es_mx/mes.json": {
-   "hash": "7042c5924bd21385",
+  "es_mx/merequester.json": {
+   "hash": "55709dfdfff8f82d",
    "revisadas": 0,
-   "ia": 7
+   "ia": 1
+  },
+  "es_mx/mes.json": {
+   "hash": "af27d3af1d660016",
+   "revisadas": 0,
+   "ia": 9
   },
   "es_mx/mezz_config.json": {
    "hash": "7d8a89e5ef74bbcf",
    "revisadas": 0,
    "ia": 18
+  },
+  "es_mx/mfr.json": {
+   "hash": "f32112a1b829ef53",
+   "revisadas": 0,
+   "ia": 22
   },
   "es_mx/midnightlib.json": {
    "hash": "8dbe973a01f41515",
@@ -9726,10 +10241,20 @@
    "revisadas": 0,
    "ia": 13
   },
-  "es_mx/minecraft.json": {
-   "hash": "eec6f362fa7c338a",
+  "es_mx/minecells.json": {
+   "hash": "624497ea65bea5bf",
    "revisadas": 0,
-   "ia": 136
+   "ia": 380
+  },
+  "es_mx/minecraft.json": {
+   "hash": "ee98f8d676b7af34",
+   "revisadas": 0,
+   "ia": 257
+  },
+  "es_mx/mmr.json": {
+   "hash": "b1d0df203772e4d0",
+   "revisadas": 0,
+   "ia": 4
   },
   "es_mx/mmv.json": {
    "hash": "55a244c6e23e2d33",
@@ -9737,9 +10262,9 @@
    "ia": 7
   },
   "es_mx/mns.json": {
-   "hash": "7311baf22618800b",
+   "hash": "c1d0a0da308de94e",
    "revisadas": 0,
-   "ia": 7
+   "ia": 11
   },
   "es_mx/mobhealthbar.json": {
    "hash": "147c42f12159f49e",
@@ -9761,35 +10286,55 @@
    "revisadas": 0,
    "ia": 4
   },
+  "es_mx/modern_industrialization.json": {
+   "hash": "c7c671ed6f5b5d55",
+   "revisadas": 0,
+   "ia": 99
+  },
   "es_mx/modernfix.json": {
    "hash": "6b4e1b49095de7c9",
    "revisadas": 0,
    "ia": 34
   },
   "es_mx/modmenu.json": {
-   "hash": "5fe1b8e10fb33f9e",
+   "hash": "fe5a7343852ad123",
    "revisadas": 0,
-   "ia": 55
+   "ia": 60
   },
   "es_mx/modpack-update-checker.json": {
    "hash": "4fcafdf9ac818594",
    "revisadas": 0,
    "ia": 48
   },
-  "es_mx/moogs_structures.json": {
-   "hash": "08294ae6af7551ba",
+  "es_mx/moogs_paths.json": {
+   "hash": "51f9a5018339638f",
    "revisadas": 0,
-   "ia": 14
+   "ia": 5
+  },
+  "es_mx/moogs_structures.json": {
+   "hash": "8d22c2fb6fc68729",
+   "revisadas": 0,
+   "ia": 18
   },
   "es_mx/moonlight.json": {
    "hash": "7a8f7723b9e50e03",
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/more_rpg_classes.json": {
+   "hash": "271fa9e6f569278b",
+   "revisadas": 0,
+   "ia": 20
+  },
   "es_mx/moretinygates.json": {
    "hash": "f683dbaca8835baf",
    "revisadas": 0,
    "ia": 18
+  },
+  "es_mx/mos.json": {
+   "hash": "cf4ecf1617769eaa",
+   "revisadas": 0,
+   "ia": 6
   },
   "es_mx/mowzies_cataclysm.json": {
    "hash": "0f7099f2dcc7cbcd",
@@ -9801,10 +10346,20 @@
    "revisadas": 0,
    "ia": 142
   },
+  "es_mx/mtr.json": {
+   "hash": "eeabb7cb5ca1b0a7",
+   "revisadas": 0,
+   "ia": 24
+  },
   "es_mx/musketmod.json": {
    "hash": "21b2c2982638e710",
    "revisadas": 0,
    "ia": 40
+  },
+  "es_mx/mutant_skeleton_armor_tweaks.json": {
+   "hash": "d7fe558b4ad937c4",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/mutantmonsters.json": {
    "hash": "e5f2c39fd3c4cb9e",
@@ -9812,9 +10367,9 @@
    "ia": 24
   },
   "es_mx/mvs.json": {
-   "hash": "dc37e258a2444ad9",
+   "hash": "64caf16f3c58f127",
    "revisadas": 0,
-   "ia": 7
+   "ia": 11
   },
   "es_mx/mynethersdelight.json": {
    "hash": "cbba97fb8ae2de81",
@@ -9826,15 +10381,20 @@
    "revisadas": 0,
    "ia": 479
   },
+  "es_mx/mythicupgrades.json": {
+   "hash": "8b472af2449a9fa8",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/nameless_trinkets.json": {
    "hash": "c9bb114f423dfa9b",
    "revisadas": 0,
    "ia": 187
   },
   "es_mx/naturalist.json": {
-   "hash": "2792f62c3b07b679",
+   "hash": "4b6ea44780f203f9",
    "revisadas": 0,
-   "ia": 268
+   "ia": 269
   },
   "es_mx/nbtac.json": {
    "hash": "630ca30dcb8187b4",
@@ -9876,6 +10436,11 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/newblahaj.json": {
+   "hash": "b51f06ab562d4772",
+   "revisadas": 0,
+   "ia": 45
+  },
   "es_mx/nitrogen_internals.json": {
    "hash": "9d5af68e5dc2a0d6",
    "revisadas": 0,
@@ -9886,10 +10451,20 @@
    "revisadas": 0,
    "ia": 67
   },
-  "es_mx/notenoughanimations.json": {
-   "hash": "e91f2a9ccc1912e8",
+  "es_mx/noindium.json": {
+   "hash": "291f1b06c6f1dc7b",
    "revisadas": 0,
-   "ia": 53
+   "ia": 3
+  },
+  "es_mx/notenoughanimations.json": {
+   "hash": "812491a0760347d4",
+   "revisadas": 0,
+   "ia": 55
+  },
+  "es_mx/obe.json": {
+   "hash": "8f853b9b2c548957",
+   "revisadas": 0,
+   "ia": 4
   },
   "es_mx/obscure_api.json": {
    "hash": "4f7e8e602f227e7e",
@@ -9911,6 +10486,21 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/onlyexcavators.json": {
+   "hash": "a03783d18bb3c7e5",
+   "revisadas": 0,
+   "ia": 13
+  },
+  "es_mx/opacpvp.json": {
+   "hash": "124c827a3a18a38b",
+   "revisadas": 0,
+   "ia": 2
+  },
+  "es_mx/opacui.json": {
+   "hash": "7fa9bb084b71ffc6",
+   "revisadas": 0,
+   "ia": 62
+  },
   "es_mx/openloader.json": {
    "hash": "a3af1b39282e6d2b",
    "revisadas": 0,
@@ -9920,6 +10510,16 @@
    "hash": "8863612801958732",
    "revisadas": 0,
    "ia": 540
+  },
+  "es_mx/owo.json": {
+   "hash": "d3096899b9c6e9a2",
+   "revisadas": 0,
+   "ia": 3
+  },
+  "es_mx/paladins.json": {
+   "hash": "c127cf61feb20116",
+   "revisadas": 0,
+   "ia": 103
   },
   "es_mx/paraglider.json": {
    "hash": "390e95cf7e1149a1",
@@ -9945,6 +10545,11 @@
    "hash": "7d790419965ab6a2",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_mx/pehkui.json": {
+   "hash": "b8af70e346572f7b",
+   "revisadas": 0,
+   "ia": 84
   },
   "es_mx/philipsruins.json": {
    "hash": "f80257e8c5767640",
@@ -9986,20 +10591,80 @@
    "revisadas": 0,
    "ia": 40
   },
+  "es_mx/porting_lib.json": {
+   "hash": "9c66305bf42bb3bd",
+   "revisadas": 0,
+   "ia": 7
+  },
+  "es_mx/porting_lib_gametest.json": {
+   "hash": "f9243af0e1c63fca",
+   "revisadas": 0,
+   "ia": 13
+  },
   "es_mx/precisionprospecting.json": {
    "hash": "a26c02e152a20e47",
    "revisadas": 0,
    "ia": 70
   },
   "es_mx/presencefootsteps.json": {
-   "hash": "6e3cb1562c966e86",
+   "hash": "4767f93f389bb4ce",
+   "revisadas": 0,
+   "ia": 64
+  },
+  "es_mx/progressivevelocity.json": {
+   "hash": "4defe08f180d1d35",
    "revisadas": 0,
    "ia": 61
+  },
+  "es_mx/projectile_damage.json": {
+   "hash": "be83385eb7e22558",
+   "revisadas": 0,
+   "ia": 3
   },
   "es_mx/projectvibrantjourneys.json": {
    "hash": "56b03002c7cc04a5",
    "revisadas": 0,
    "ia": 72
+  },
+  "es_mx/promenade.json": {
+   "hash": "fbaf2b0ea1c92089",
+   "revisadas": 0,
+   "ia": 188
+  },
+  "es_mx/prominence.json": {
+   "hash": "a8923ff9fb9f8a38",
+   "revisadas": 0,
+   "ia": 193
+  },
+  "es_mx/prominent.json": {
+   "hash": "d46592422b3afe7b",
+   "revisadas": 0,
+   "ia": 1286
+  },
+  "es_mx/prominent_ost.json": {
+   "hash": "5ec435c9a14abc8b",
+   "revisadas": 0,
+   "ia": 10
+  },
+  "es_mx/prominent_overrides.json": {
+   "hash": "b65d258fb522bd69",
+   "revisadas": 0,
+   "ia": 1
+  },
+  "es_mx/prominent_settings.json": {
+   "hash": "93b96ee7e8f64471",
+   "revisadas": 0,
+   "ia": 18
+  },
+  "es_mx/prominent_talents.json": {
+   "hash": "a6d53a1c7af7c65f",
+   "revisadas": 0,
+   "ia": 14
+  },
+  "es_mx/puffish_attributes.json": {
+   "hash": "4f75a6cae21616b9",
+   "revisadas": 0,
+   "ia": 31
   },
   "es_mx/punchy.json": {
    "hash": "b1f1cf609880614a",
@@ -10036,6 +10701,11 @@
    "revisadas": 0,
    "ia": 699
   },
+  "es_mx/quartzelv.json": {
+   "hash": "49c239e3547ab007",
+   "revisadas": 0,
+   "ia": 7
+  },
   "es_mx/questsadditions.json": {
    "hash": "6acca47a71159252",
    "revisadas": 0,
@@ -10047,9 +10717,9 @@
    "ia": 32
   },
   "es_mx/railways.json": {
-   "hash": "aeff990c98872e68",
+   "hash": "c9cd7f4db84356ed",
    "revisadas": 0,
-   "ia": 1118
+   "ia": 1136
   },
   "es_mx/random_crits.json": {
    "hash": "cf5559b8e2f7c2b4",
@@ -10076,6 +10746,11 @@
    "revisadas": 0,
    "ia": 3
   },
+  "es_mx/reborncore.json": {
+   "hash": "05a361a3989a9503",
+   "revisadas": 0,
+   "ia": 6
+  },
   "es_mx/recrafted_creatures.json": {
    "hash": "273f7ee70b760c39",
    "revisadas": 0,
@@ -10092,9 +10767,9 @@
    "ia": 72
   },
   "es_mx/regions_unexplored.json": {
-   "hash": "febc1c4a217765f4",
+   "hash": "18a0c64132661c40",
    "revisadas": 0,
-   "ia": 905
+   "ia": 1044
   },
   "es_mx/relics.json": {
    "hash": "aba9e2ca3d43a792",
@@ -10131,10 +10806,20 @@
    "revisadas": 0,
    "ia": 14
   },
+  "es_mx/rogues.json": {
+   "hash": "ff19430645b0ec3d",
+   "revisadas": 0,
+   "ia": 8
+  },
   "es_mx/royalvariations.json": {
    "hash": "419f71ab22ce31cb",
    "revisadas": 0,
    "ia": 36
+  },
+  "es_mx/rpg-minibosses.json": {
+   "hash": "13a47e3bb3c36f1a",
+   "revisadas": 0,
+   "ia": 72
   },
   "es_mx/rrls.json": {
    "hash": "517997f5e70847c5",
@@ -10166,10 +10851,20 @@
    "revisadas": 0,
    "ia": 31
   },
+  "es_mx/satisfying_buttons.json": {
+   "hash": "e5e4ed4a57d23978",
+   "revisadas": 0,
+   "ia": 10
+  },
   "es_mx/sawmill.json": {
    "hash": "1f5550a1bac5c4ad",
    "revisadas": 0,
    "ia": 4
+  },
+  "es_mx/sbprom.json": {
+   "hash": "e500002f5968633e",
+   "revisadas": 0,
+   "ia": 6
   },
   "es_mx/scholar.json": {
    "hash": "66bb5eaff3062adc",
@@ -10180,6 +10875,11 @@
    "hash": "c1e20ac6f992af47",
    "revisadas": 0,
    "ia": 8
+  },
+  "es_mx/sdrp_expansion.json": {
+   "hash": "2f876f70411230ce",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/seadwellers.json": {
    "hash": "e1d13fdc83036420",
@@ -10226,6 +10926,11 @@
    "revisadas": 0,
    "ia": 29
   },
+  "es_mx/shield_overhaul.json": {
+   "hash": "91accffa46fe7f63",
+   "revisadas": 0,
+   "ia": 5
+  },
   "es_mx/shieldexp.json": {
    "hash": "bd8d93cdbe0080b9",
    "revisadas": 0,
@@ -10241,25 +10946,65 @@
    "revisadas": 0,
    "ia": 116
   },
+  "es_mx/simply_skills_tweaks.json": {
+   "hash": "5fbe4596451d6f35",
+   "revisadas": 0,
+   "ia": 41
+  },
+  "es_mx/simply_swords_tweaks.json": {
+   "hash": "289123e75da721c1",
+   "revisadas": 0,
+   "ia": 4
+  },
+  "es_mx/simplyskills.json": {
+   "hash": "b781ea5133c5ad5c",
+   "revisadas": 0,
+   "ia": 1150
+  },
+  "es_mx/simplyswords.json": {
+   "hash": "edeeaa3a775729c1",
+   "revisadas": 0,
+   "ia": 357
+  },
+  "es_mx/simplytooltips.json": {
+   "hash": "1fe99019606af381",
+   "revisadas": 0,
+   "ia": 3
+  },
   "es_mx/smallships.json": {
    "hash": "3050f59a509c90f3",
    "revisadas": 0,
    "ia": 268
+  },
+  "es_mx/smart_tooltip_scroll.json": {
+   "hash": "ad4bef9a771f508c",
+   "revisadas": 0,
+   "ia": 1
   },
   "es_mx/smoothboot.json": {
    "hash": "07bc5a80ed363869",
    "revisadas": 0,
    "ia": 4
   },
+  "es_mx/smwyg.json": {
+   "hash": "8a69270a712c3a37",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/sns.json": {
    "hash": "44e85fd1f196a19a",
    "revisadas": 0,
    "ia": 69
   },
-  "es_mx/sodium.json": {
-   "hash": "c99eae2f5d2105f5",
+  "es_mx/sodium-extra.json": {
+   "hash": "bcd5a0dd0857f02c",
    "revisadas": 0,
-   "ia": 179
+   "ia": 22
+  },
+  "es_mx/sodium.json": {
+   "hash": "d7b0f8ee03f40ae2",
+   "revisadas": 0,
+   "ia": 204
   },
   "es_mx/sodiumdynamiclights.json": {
    "hash": "06aaaca0971f27ec",
@@ -10276,15 +11021,40 @@
    "revisadas": 0,
    "ia": 56
   },
+  "es_mx/sollib.json": {
+   "hash": "2cf62263f83bfbbe",
+   "revisadas": 0,
+   "ia": 6
+  },
   "es_mx/sophisticatedbackpacks.json": {
    "hash": "ff7ad940b24e70b9",
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/sortilege.json": {
+   "hash": "acf813bc8708d569",
+   "revisadas": 0,
+   "ia": 111
+  },
+  "es_mx/soulbinding.json": {
+   "hash": "45575e858d49d99c",
+   "revisadas": 0,
+   "ia": 2
+  },
   "es_mx/soulfulnether.json": {
    "hash": "b8c9fad0a65253d7",
    "revisadas": 0,
    "ia": 2
+  },
+  "es_mx/soulmaster.json": {
+   "hash": "09a32a309316b816",
+   "revisadas": 0,
+   "ia": 3
+  },
+  "es_mx/soulsweapons.json": {
+   "hash": "1914d70bfb8e3f04",
+   "revisadas": 0,
+   "ia": 67
   },
   "es_mx/sound_physics_remastered.json": {
    "hash": "3b83aa40f435ca02",
@@ -10325,6 +11095,21 @@
    "hash": "11041250a2f52179",
    "revisadas": 0,
    "ia": 20
+  },
+  "es_mx/spell_engine.json": {
+   "hash": "94d9bf73165628ca",
+   "revisadas": 0,
+   "ia": 63
+  },
+  "es_mx/spell_power.json": {
+   "hash": "ddaba18f37d6c04b",
+   "revisadas": 0,
+   "ia": 23
+  },
+  "es_mx/spellbladenext.json": {
+   "hash": "06cbe10ba61499d7",
+   "revisadas": 0,
+   "ia": 37
   },
   "es_mx/splash_milk.json": {
    "hash": "2ceb2fa94f540292",
@@ -10416,10 +11201,30 @@
    "revisadas": 0,
    "ia": 1
   },
+  "es_mx/swampier_swamps.json": {
+   "hash": "3095d28dc5e65732",
+   "revisadas": 0,
+   "ia": 39
+  },
   "es_mx/takesapillage.json": {
    "hash": "afd3967b2696e8b7",
    "revisadas": 0,
    "ia": 43
+  },
+  "es_mx/techreborn.json": {
+   "hash": "4d0bb809ad9f423d",
+   "revisadas": 0,
+   "ia": 11
+  },
+  "es_mx/telescope.json": {
+   "hash": "8a09a0faa8a5a6a5",
+   "revisadas": 0,
+   "ia": 45
+  },
+  "es_mx/testosterone.json": {
+   "hash": "49434e82773f2999",
+   "revisadas": 0,
+   "ia": 139
   },
   "es_mx/textile.json": {
    "hash": "6fd91dfcd2093551",
@@ -10546,10 +11351,20 @@
    "revisadas": 0,
    "ia": 667
   },
+  "es_mx/thermoo.json": {
+   "hash": "2fdbb379c26e53cc",
+   "revisadas": 0,
+   "ia": 18
+  },
   "es_mx/thinair.json": {
    "hash": "999533d248dfecd6",
    "revisadas": 0,
    "ia": 31
+  },
+  "es_mx/things.json": {
+   "hash": "eb3af831f81394a7",
+   "revisadas": 0,
+   "ia": 2
   },
   "es_mx/tinycoal.json": {
    "hash": "81375e9b6e25fe2d",
@@ -10606,6 +11421,11 @@
    "revisadas": 0,
    "ia": 2
   },
+  "es_mx/travelersbackpack.json": {
+   "hash": "7d041fc94346ee3b",
+   "revisadas": 0,
+   "ia": 14
+  },
   "es_mx/travelerstitles.json": {
    "hash": "71674d40bb3e77fc",
    "revisadas": 0,
@@ -10622,9 +11442,9 @@
    "ia": 5
   },
   "es_mx/trender.json": {
-   "hash": "4e0454dd080ea2e6",
+   "hash": "0164b167a559df44",
    "revisadas": 0,
-   "ia": 10
+   "ia": 11
   },
   "es_mx/trotting_wagons.json": {
    "hash": "4896aea7e9a0a0dd",
@@ -10666,6 +11486,11 @@
    "revisadas": 0,
    "ia": 4
   },
+  "es_mx/unrestricted_enchanting.json": {
+   "hash": "23f7b484e29881a7",
+   "revisadas": 0,
+   "ia": 1
+  },
   "es_mx/unstableportals.json": {
    "hash": "38aac045eb8ff136",
    "revisadas": 0,
@@ -10701,6 +11526,11 @@
    "revisadas": 0,
    "ia": 13
   },
+  "es_mx/vanilla_enchants_expanded.json": {
+   "hash": "d0be885b351f657d",
+   "revisadas": 0,
+   "ia": 14
+  },
   "es_mx/vanillabackport.json": {
    "hash": "675b5c1426ae959a",
    "revisadas": 0,
@@ -10726,10 +11556,15 @@
    "revisadas": 0,
    "ia": 8
   },
-  "es_mx/vinery.json": {
-   "hash": "b36b497c93c30eda",
+  "es_mx/villagertradingplus.json": {
+   "hash": "a15650ef7ba6e90e",
    "revisadas": 0,
-   "ia": 174
+   "ia": 2
+  },
+  "es_mx/vinery.json": {
+   "hash": "789d0412f5238362",
+   "revisadas": 0,
+   "ia": 175
   },
   "es_mx/vintageimprovements.json": {
    "hash": "61da02ae857b57d2",
@@ -10750,6 +11585,11 @@
    "hash": "e5e1bec9eb3576d4",
    "revisadas": 0,
    "ia": 65
+  },
+  "es_mx/wands.json": {
+   "hash": "64dce66ae9355916",
+   "revisadas": 0,
+   "ia": 113
   },
   "es_mx/wardrobe.json": {
    "hash": "d45ee8a8d3d7f49c",
@@ -10781,10 +11621,25 @@
    "revisadas": 0,
    "ia": 10
   },
+  "es_mx/windchimes.json": {
+   "hash": "a0057f49792d6735",
+   "revisadas": 0,
+   "ia": 6
+  },
   "es_mx/windy.json": {
    "hash": "d1ea5f0ca7cb5da0",
    "revisadas": 0,
    "ia": 23
+  },
+  "es_mx/witherstormmod.json": {
+   "hash": "48f12a8ec78ba5cc",
+   "revisadas": 0,
+   "ia": 1
+  },
+  "es_mx/wizards.json": {
+   "hash": "b01db7c3e4991742",
+   "revisadas": 0,
+   "ia": 51
   },
   "es_mx/woodencog.json": {
    "hash": "97a7c5cce0a60170",
@@ -10837,9 +11692,9 @@
    "ia": 1
   },
   "es_mx/yigd.json": {
-   "hash": "ba0809ddee5e74a1",
+   "hash": "288e82099f894cc3",
    "revisadas": 0,
-   "ia": 27
+   "ia": 32
   },
   "es_mx/youthief.json": {
    "hash": "40ba4ef74f8b42e0",
@@ -10850,6 +11705,16 @@
    "hash": "16083c7749c27195",
    "revisadas": 0,
    "ia": 1
+  },
+  "es_mx/zenith.json": {
+   "hash": "53c7fdb80748ea62",
+   "revisadas": 0,
+   "ia": 494
+  },
+  "es_mx/zenith_attributes.json": {
+   "hash": "6c26f672d5367b11",
+   "revisadas": 0,
+   "ia": 115
   },
   "es_mx/zeta.json": {
    "hash": "5f387f6655847aa1",

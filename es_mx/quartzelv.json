@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Display particles": "Mostrar partículas",
+  "Max Distance of Quartz Elevator": "Distancia máxima del ascensor de cuarzo",
+  "Max Distance of Smooth Quartz Elevator": "Distancia máxima del ascensor de cuarzo pulido",
+  "Moving between Different Elevator Types": "Movimiento entre diferentes tipos de ascensores",
+  "Player Only": "Solo para jugadores",
+  "Quartz Elevator": "Ascensor de cuarzo",
+  "Smooth Quartz Elevator": "Ascensor de cuarzo pulido"
+ }
+}

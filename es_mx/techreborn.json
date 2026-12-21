@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s suffered from acute radiation sickness": "%s sufrió de una grave enfermedad por radiación",
+  "%s suffered from acute radiation sickness trying to outrun %s": "%s sufrió de una grave enfermedad por radiación al intentar escapar de %s",
+  "Energy": "Energía",
+  "Experience": "Experiencia",
+  "Hide Loaded Chunks": "Ocultar bloques de carga",
+  "Launch Speed": "Velocidad de lanzamiento",
+  "Radius": "Radio",
+  "Set Effect:": "Establecer efecto:",
+  "Show Loaded Chunks": "Mostrar bloques de carga",
+  "When on All Equipment:": "Cuando está en todo equipo:",
+  "When on Power:": "Cuando está en poder:"
+ }
+}

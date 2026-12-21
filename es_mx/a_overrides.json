@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%COST%: Every %EYES_TENTACLE_RATE% seconds, Ominous Eyes will have a %EYES_CHANCE% chance to haunt you while out of combat.": "%COST%: Cada %EYES_TENTACLE_RATE% segundos, Ominous Eyes tendrá un %EYES_CHANCE% de probabilidad de atormentarte mientras no estés en combate.",
+  "§b聾§r Armor Toughness": "§b聾§r Resistencia de la armadura",
+  "§eAlnilam's Sight": "§eAlnilam's Sight",
+  "§eAlnitak's Might": "§ePoder de Alnitak",
+  "§eDeathchill Tome": "§eTomo de Frío de la Muerte",
+  "§eEchoes Unleashed": "§eEcos Desatados",
+  "§eMintaka's Fright": "§eMintaka's Fright",
+  "§ePhoenix Rites": "§e Rituales del Fénix",
+  "§eRunic Invocations": "§eInvocaciones Rúnicas",
+  "§e牢§r Reabsorption": "§e牢§r Reabsorción",
+  "§f弄§r Physical Damage": "§f弄§r Daño físico",
+  "§f籠§r Haste": "§f籠§r Prisa minera",
+  "§f聾§r Armor": "§f聾§r Armadura",
+  "§f牢§r Max Health": "§f牢§r Salud máxima",
+  "§f縷§r Fire Power": "§f縷§r Poder de fuego",
+  "§f陋§r Arcane Power": "§f陋§r Poder arcano",
+  "§f勒§r Frost Power": "§f勒§r Poder de escarcha",
+  "§f肋§r Blood Power": "§f肋§r Poder de sangre",
+  "§f凜§r Unholy Power": "§f凜§r Poder profano",
+  "§f綾§r Holy Power": "§f綾§r Poder sagrado",
+  "§f菱§r Soul Power": "§f菱§r Poder del alma",
+  "§f陵§r Lightning Power": "§f陵§r Poder de relámpago"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Actions": "Acciones",
+  "Auto-Bypass all items": "Bypass automático de todos los ítems",
+  "Auto-Bypass held items": "Bypass automático de ítems en la mano",
+  "Auto-Bypass offhand swapping": "Bypass automático al cambiar de ítem en la mano rápida",
+  "Bypass Locks (Hold)": "Desactivar cerraduras (Mantener pulsado)",
+  "Enable chat notification": "Habilitar notificación en el chat",
+  "Enable hud indicator": "Habilitar indicador en la interfaz",
+  "Enable notifications": "Habilitar notificaciones",
+  "Hotbar": "Barra de acceso rápido",
+  "ItemLocks": "ItemLocks",
+  "ItemLocks Config": "Configuración de ItemLocks",
+  "Key Binding Error Messages": "Mensajes de error de atajos de teclado",
+  "Show hotbar locks": "Mostrar cerraduras en la barra de acceso rápido",
+  "Show options": "Mostrar opciones",
+  "Toggle Lock (Hold)": "Activar/desactivar cerradura (Mantener pulsado)",
+  "Version Notifications": "Notificaciones de versión",
+  "When disabled, locks won't show up on the hotbar.": "Cuando está deshabilitado, las cerraduras no aparecerán en la barra de acceso rápido.",
+  "When enabled, allows the mod to give feedback depending on version changes.": "Cuando está habilitado, permite que el mod proporcione información dependiendo de los cambios de versión.",
+  "When enabled, bypass is always active except for when dropping items with the drop key": "Cuando está habilitado, el bypass siempre está activo, excepto al dejar caer ítems con la tecla de dejar caer.",
+  "When enabled, holding an item in an inventory will always bypass locks": "Cuando está habilitado, mantener un ítem en el inventario siempre bypassará las cerraduras.",
+  "When enabled, sends version feedback into chat when joining a world or server.": "Cuando está habilitado, envía información de la versión al chat al unirte a un mundo o servidor.",
+  "When enabled, shows version feedback in the game UI.": "Cuando está habilitado, muestra información de la versión en la interfaz de usuario del juego.",
+  "When enabled, swapping items with the offhand will always bypass locks": "Cuando está habilitado, cambiar ítems con la mano rápida siempre bypassará las cerraduras.",
+  "§6ItemLocks§8: §7Lock bypass key has been reset to default to prevent crash!": "§6ItemLocks§8: §7La llave para desactivar las cerraduras se ha restablecido a su valor predeterminado para evitar fallos.",
+  "§6ItemLocks§8: §7Lock toggle key has been reset to default to prevent crash!": "§6ItemLocks§8: §7La llave para activar/desactivar las cerraduras se ha restablecido a su valor predeterminado para evitar fallos.",
+  "§6ItemLocks§8: §7Show options key has been reset to default to prevent crash!": "§6ItemLocks§8: §7La llave para mostrar las opciones se ha restablecido a su valor predeterminado para evitar fallos."
+ }
+}

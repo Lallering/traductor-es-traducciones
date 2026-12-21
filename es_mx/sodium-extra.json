@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Created when a wind charge hits a block. Spawns a number of gust particles.": "Se crea cuando una carga de viento impacta un bloque. Genera una cantidad de partículas de viento.",
+  "Dust Pillar": "Pilar de polvo",
+  "Gust Emitter Large": "Emisor de viento grande",
+  "Gust Emitter Small": "Emisor de viento pequeño",
+  "If enabled, beacon beams will be limited to the maximum height of the world.": "Si está habilitado, los haces de los faros tendrán una altura máxima limitada al mundo.",
+  "Item Cobweb": "Ítem de telaraña",
+  "Limit Beacon Beam Height": "Limitar la altura del haz del faro",
+  "Omnius Spawning": "Generación ominosa",
+  "Produced by entities with the Infested effect.": "Producido por entidades con el efecto Infestado.",
+  "Produced by entities with the weaving effect.": "Producida por entidades con el efecto de telaraña.",
+  "Produced by mace smash attacks.": "Producido por ataques de golpe con la maza.",
+  "Produced by mobs with the Wind Charged effect.": "Producido por mobs con el efecto Carga de Viento.",
+  "Produced by players and mobs with the Raid Omen effect.": "Producido por jugadores y criaturas con el efecto Presagio de Asedio.",
+  "Produced by players and mobs with the Trial Omen effect.": "Producido por jugadores y criaturas con el efecto Presagio de prueba.",
+  "Produced when a Ominous Trial Spawner is activated.": "Se produce cuando se activa un Generador de Pruebas Ominosas.",
+  "Produced when a Trial Spawner is activated.": "Se produce cuando se activa un Generador de Pruebas.",
+  "Produced when a player is near a vault.": "Se genera cuando un jugador está cerca de una bóveda.",
+  "Raid Omen": "Presagio de incursión",
+  "Small Gust": "Pequeño viento",
+  "Trial Omen": "Presagio de prueba",
+  "Trial Spawner Detection Omnius": "Detección de generador de pruebas ominoso",
+  "Vault Connection": "Conexión de bóveda"
+ }
+}

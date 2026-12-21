@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Arrows and bolts hit Endermen instead of making them teleport away.": "Las flechas y los proyectiles golpean a los Enderman en lugar de hacer que se teletransporten.",
+  "Arrows and bolts still hurt bosses that ignore arrows, with part of their damage: up to two thirds, half for tipped arrows.": "Las flechas y los proyectiles aún dañan a los jefes que ignoran las flechas, con parte de su daño: hasta dos tercios, la mitad para las flechas con efecto.",
+  "Enchanted Tip": "Punta encantada",
+  "Ender Trick": "Truco del ender",
+  "Excluded Weapons": "Armas excluidas",
+  "Items that can never get Looting, and whose Looting does nothing. Item ids, #tags or namespace:*.": "Ítems que nunca pueden obtener Saqueo, y cuyo Saqueo no hace nada. IDs de ítems, #tags o namespace:*.",
+  "Items that can never get Smite, and whose Smite does nothing. Item ids, #tags or namespace:*.": "Ítems que nunca pueden obtener Castigo, y cuyo Castigo no hace nada. IDs de ítems, #tags o namespace:*.",
+  "Items that can never get Zenith's Knowledge of the Ages, and whose Knowledge does nothing. Item ids, #tags or namespace:*.": "Ítems que nunca pueden obtener Zenith's Poder del Conocimiento, y cuyo Poder del Conocimiento no hace nada. IDs de ítems, #tags o namespace:*.",
+  "Items that can never get Zenith's Scavenger, and whose Scavenger does nothing. Item ids, #tags or namespace:*.": "Ítems que nunca pueden obtener Zenith's Carroña, y cuya Carroña no hace nada. IDs de ítems, #tags o namespace:*.",
+  "Knowledge of the Ages Excluded": "Poder del conocimiento excluido",
+  "Looting Excluded": "Saqueo excluido",
+  "Scavenger Excluded": "Carroña excluida",
+  "Smite Excluded": "Castigo excluido",
+  "Vanilla Enchants Expanded": "Encantamientos Vanilla expandidos"
+ }
+}

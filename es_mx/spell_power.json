@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Air Power": "Poder del aire",
+  "Air Spell Power": "Poder de hechizo de aire",
+  "Blood Power": "Poder de sangre",
+  "Blood Spell Power": "Poder de hechizo de sangre",
+  "Earth Power": "Poder de la tierra",
+  "Earth Spell Power": "Poder de hechizo de tierra",
+  "Holy Power": "Poder sagrado",
+  "Holy Spell Power": "Poder de hechizo sagrado",
+  "Increases all kinds of spell damage you deal": "Aumenta todo tipo de daño de hechizos que infliges",
+  "Increases arcane and fire spell damage you deal": "Aumenta el daño de los hechizos arcano y de fuego que infliges",
+  "Increases chance of critical strikes done with spells": "Aumenta la probabilidad de golpes críticos al usar hechizos",
+  "Increases damage/healing of critical strikes done with spells": "Aumenta el daño/curación de los golpes críticos al usar hechizos",
+  "Increases healing and lightning spell damage you deal": "Aumenta la curación y el daño de los hechizos de rayo que infliges",
+  "Increases soul and frost spell damage you deal": "Aumenta el daño de los hechizos de alma y de escarcha que infliges",
+  "Nature Power": "Poder de la naturaleza",
+  "Nature Spell Power": "Poder de hechizo de naturaleza",
+  "Shadow Power": "Poder de las sombras",
+  "Shadow Spell Power": "Poder de hechizo de sombra",
+  "Spell Resistance": "Resistencia a hechizos",
+  "Unholy Power": "Poder profano",
+  "Unholy Spell Power": "Poder de hechizo profano",
+  "Water Power": "Poder del agua",
+  "Water Spell Power": "Poder de hechizo de agua"
+ }
+}

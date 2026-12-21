@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s has been detected, changing the settings may cause issues!": "Se ha detectado %s, cambiar la configuración puede causar problemas.",
+  "Enables optimizations for some custom skulls from servers or player heads, this requires a resource pack containing the textures of the skulls to work.": "Habilita optimizaciones para algunas calaveras personalizadas de servidores o cabezas de jugador. Esto requiere un paquete de recursos que contenga las texturas de las calaveras para que funcione.",
+  "Maximum distance in blocks at which block entities not meshed into the chunk are rendered. Meshed block entities are part of the chunk and ignore this setting.": "Distancia máxima en bloques a la que se renderizan las entidades de bloque que no están integradas en el chunk. Las entidades de bloque integradas en el chunk ignoran esta configuración.",
+  "Used to fully disable this mod.": "Se utiliza para desactivar completamente este mod."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Config for %s of type %s found at %s": "Configuración para %s de tipo %s encontrada en %s",
+  "Config for %s of type %s not found": "Configuración para %s de tipo %s no encontrada",
+  "Enum constant must be one of {0}, found {1}": "La constante del enum debe ser una de {0}, se encontró {1}",
+  "Gravity": "Gravedad",
+  "Nametag Render Distance": "Distancia de visualización de las etiquetas de nombre",
+  "Step Height": "Altura del escalón",
+  "Swim Speed": "Velocidad de nado"
+ }
+}

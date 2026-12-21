@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a generated network of paths and trails to the overworld, with biome-specific styles and roadside decorations like cairns, signposts and lamps. Fully configurable through datapacks.": "Añade una red generada de caminos y senderos al mundo, con estilos específicos para cada bioma y decoraciones a lo largo del camino, como montículos de piedras, señales y faroles. Totalmente configurable a través de datapacks.",
+  "Adds a generated network of paths and trails to the overworld, with biome-specific surfaces and scattered decorations like cairns, signposts and shrines. Fully configurable through datapacks.": "Añade una red generada de caminos y senderos al mundo, con superficies específicas para cada bioma y decoraciones dispersas como montículos de piedras, señales y santuarios. Totalmente configurable a través de datapacks.",
+  "How often each path network lays a path, from 0% (never) to 100% (every time). Changes apply when a world starts, to paths not laid yet. Lowering one only leaves paths out; it never moves a path. A server uses its own config/moogs_paths.json.": "Con qué frecuencia cada red de caminos crea un camino, desde 0% (nunca) hasta 100% (siempre). Los cambios se aplican cuando se inicia un mundo, a los caminos que aún no se han generado. Reducir la frecuencia simplemente evita que se creen caminos; nunca mueve un camino existente. Un servidor utiliza su propio archivo config/moogs_paths.json.",
+  "The path rarity sliders need Cloth Config. Without it, set each path's chance (0 to 100) in config/moogs_paths.json.": "Los controles deslizantes de rareza de los caminos requieren Cloth Config. Sin él, establece la probabilidad de cada camino (de 0 a 100) en config/moogs_paths.json.",
+  "config/%s can't be read, so changes here won't be saved. Fix or delete the file.": "No se puede leer el archivo config/%s, por lo que los cambios aquí no se guardarán. Arregla o elimina el archivo."
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s was not found.": "No se encontró %s.",
+  "An error occured during the serialization process.": "Ocurrió un error durante el proceso de serialización.",
+  "FakerLib": "FakerLib",
+  "Saved %s to %s.": "Guardado %s en %s.",
+  "Toggle Patreon Trails": "Activar/desactivar rastros de Patreon",
+  "Toggle Patreon Trails off": "Desactivar Rastros de Patreon",
+  "Toggle Patreon Trails on": "Activar rastros de Patreon",
+  "Toggle Patreon Wings": "Activar/desactivar alas de Patreon",
+  "Toggle Patreon Wings off": "Desactivar Alas de Patreon",
+  "Toggle Patreon Wings on": "Activar alas de Patreon"
+ }
+}

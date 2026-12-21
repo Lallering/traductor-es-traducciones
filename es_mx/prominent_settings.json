@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds Portuguese translations for multiple mods, created by the community.": "Agrega traducciones al portugués para varios mods, creadas por la comunidad.",
+  "Adds Spanish translations for multiple mods, created by the community.": "Agrega traducciones al español para varios mods, creadas por la comunidad.",
+  "Click a bind to change it": "Haz clic en un control para cambiarlo",
+  "Click again to confirm.": "Haz clic de nuevo para confirmar.",
+  "Configure Individual Particles...": "Configurar Partículas Individuales...",
+  "Default": "Predeterminado",
+  "Fancy": "Detallado",
+  "Fast": "Rápido",
+  "Left-click a bind to change it • Right-click to clear": "Haz clic izquierdo en un control para cambiarlo • Haz clic derecho para borrarlo",
+  "Main Menu": "Menú principal",
+  "Minecraft Credits": "Créditos de Minecraft",
+  "Mouse": "Ratón",
+  "Open Native Sodium Settings...": "Abrir Configuración Nativa de Sodium...",
+  "Portuguese Community Translations": "Traducciones al portugués de la comunidad",
+  "Reset Keybinds": "Restablecer controles",
+  "Sodium Extra - Extras": "Sodium Extra - Extras",
+  "Spanish Community Translations": "Traducciones al español de la comunidad",
+  "ⓘ %s shared binds": "ⓘ %s controles compartidos"
+ }
+}

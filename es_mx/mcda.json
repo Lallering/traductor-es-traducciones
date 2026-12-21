@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A fiery version of thorns.": "Una versión de espinas con efecto de fuego.",
+  "A trail of fire follows the player.": "Un sendero de fuego sigue al jugador.",
+  "Allies (villagers, pets, golems, and other players) are healed when taking damage.": "Los aliados (aldeanos, mascotas, golems y otros jugadores) son curados al recibir daño.",
+  "Chance to spawn emeralds with every block explored.": "Existe la posibilidad de que aparezcan esmeraldas con cada bloque explorado.",
+  "Fading Obsidian": "Obsidiana desvanecida",
+  "Fire Trail Toggle": "Activar/desactivar sendero de fuego",
+  "Fire Trail is disabled.": "El sendero de fuego está desactivado.",
+  "Fire Trail is enabled.": "El sendero de fuego está activado.",
+  "Freezing": "Congelante",
+  "Increases the amount of damage done by fire attacks, especially Fire Aspect.": "Aumenta la cantidad de daño realizado por ataques de fuego, especialmente el efecto de fuego.",
+  "Increases the amount of damage done by poison attacks.": "Aumenta la cantidad de daño realizado por ataques de veneno.",
+  "Increases the amount of experience you gain relative to the level of the enchantment.": "Aumenta la cantidad de experiencia que obtienes en relación con el nivel del encantamiento.",
+  "MC Dungeons Armor": "Armadura de MC Dungeons",
+  "Player dodged": "El jugador esquivó",
+  "Slows and applies mining fatigue to attacker.": "Ralentiza al atacante y le aplica fatiga minera.",
+  "There is a chance when shot with an arrow that you will gain an arrow, having caught or picked up the arrow you were shot with.": "Existe la posibilidad de que, al ser disparado con una flecha, obtengas una flecha, habiendo atrapado o recogido la flecha con la que te dispararon.",
+  "When at full health, you receive the Strength effect.": "Cuando tienes la salud al máximo, recibes el efecto de fuerza.",
+  "When being attacked by two or more attackers, a magical snowball will be thrown at one of the attackers, knocking them back.": "Al ser atacado por dos o más atacantes, se lanzará una bola de nieve mágica a uno de los atacantes, empujándolos hacia atrás.",
+  "When drinking an Instant Health potion, you receive another potion from a pool of options.": "Al beber una poción de curación instantánea, recibes otra poción de un conjunto de opciones.",
+  "When drinking an Instant Health potion, you receive some form of food.": "Al beber una poción de curación instantánea, recibes algún tipo de alimento.",
+  "When drinking an Instant Health potion, you receive the Resistance effect.": "Al beber una poción de curación instantánea, recibes el efecto de resistencia.",
+  "When jumping, you gain several seconds of speed boost.": "Al saltar, obtienes varios segundos de aumento de velocidad.",
+  "When you are shot with an arrow, there is a chance that arrow will do half damage and could be flung away from you.": "Cuando te disparan con una flecha, existe la posibilidad de que la flecha haga la mitad de daño y pueda ser lanzada lejos de ti.",
+  "When you die, you can pay your way out of death with Emeralds.": "Cuando mueres, puedes evitar la muerte pagando con esmeraldas.",
+  "When your health drops below 50%, you gain the Haste effect.": "Cuando tu salud baja del 50%, obtienes el efecto de prisa minera.",
+  "Your health is reduced by 60% but you gain the Strength effect relative to the level of the enchantment.": "Tu salud se reduce en un 60%, pero obtienes el efecto de fuerza en relación con el nivel del encantamiento."
+ }
+}
