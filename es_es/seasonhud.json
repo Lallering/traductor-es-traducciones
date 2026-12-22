@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Calendar Detail Mode": "Modo de detalle del calendario",
+  "Current season length %d days (%d ticks) is not divisible by 3\n\nTo enable this feature, you will need to edit the 'seasonLength' values in 'seasons.json' to be divisible by 3": "La duración actual de la temporada %d días (%d ticks) no es divisible por 3\n\nPara habilitar esta función, deberá editar los valores 'seasonLength' en 'seasons.json' para que sean divisibles por 3",
+  "Display the season above the JourneyMap minimap, instead of below": "Mostrar la estación por encima del minimapa de JourneyMap, en lugar de debajo",
+  "Display the season name in a color": "Mostrar el nombre de la estación en color",
+  "Enable integration with minimap mods\n\nThis disables the default SeasonHud": "Activar la integración con mods de minimapa\n\nEsto desactiva el SeasonHud predeterminado",
+  "Enable the mod": "Activar el mod",
+  "Fertility Replaces Season": "Reemplazar estación por fertilidad",
+  "Having the calendar item shows the detailed version of the HUD": "Que el elemento del calendario muestre la versión detallada de la interfaz de usuario",
+  "Infertile Biome": "Bioma infértil",
+  "JourneyMap Options": "Opciones de JourneyMap",
+  "Mid Error": "Error intermedio",
+  "Minimap Options": "Opciones de minimapa",
+  "Opens the SeasonHUD Journeymap options.": "Abre las opciones de JourneyMap de SeasonHUD.",
+  "Options for how the season is displayed": "Opciones de cómo se muestra la estación",
+  "Render Season": "Renderizar temporada",
+  "Replace the season name with the current fertility\n\nThis is only active when it differs from the default of the biome": "Reemplazar el nombre de la estación con la fertilidad actual\n\nEsto solo está activo cuando difiere del valor predeterminado del bioma",
+  "Require the calendar item to be in the player's inventory to show the Hud": "Requiere que el objeto Calendario esté en el inventario del jugador para mostrar la interfaz",
+  "Season Display Options": "Opciones de visualización de la estación",
+  "Season name color options": "Opciones de color para el nombre de la estación",
+  "Show Fertility": "Mostrar fertilidad",
+  "Show the Tropical seasons (Wet/Dry) in Tropical Biomes": "Mostrar las temporadas Tropicales (Húmedo/Seco) en los biomas Tropicales",
+  "Show the default SeasonHud display when the minimap is hidden": "Mostrar la visualización predeterminada de SeasonHud cuando el minimapa está oculto",
+  "Show the fertility level of the current biome": "Mostrar el nivel de fertilidad del bioma actual",
+  "The scale of season text when no minimap is installed": "La escala del texto de la temporada cuando no está instalado el minimapa",
+  "This option is controlled by the server": "Esta opción está controlada por el servidor",
+  "Toggle for macOS Retina display scaling when using JourneyMap. Enable if the season line is rendering around the halfway point of the screen": "Activar para la escala de pantalla Retina en macOS cuando se usa JourneyMap. Activar si la línea de la estación se está renderizando en el punto medio de la pantalla",
+  "Where to display the Hud when no minimap is installed": "Dónde mostrar la interfaz de usuario cuando no se instala ningún minimapa",
+  "Winter Biome": "Bioma de invierno"
+ }
+}

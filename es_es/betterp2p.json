@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "§aAll": "§aTodos",
+  "• All bound P2Ps are now unbindable, which resets its frequency and converts it back to an §9input§7.": "• Todos los P2Ps vinculados ya no son vinculables, lo que restablece su frecuencia y los convierte de nuevo en una §9entrada§7.",
+  "• Before binding, the §aselected §aP2P §7(if output) and §bbind §btarget §7have their connections removed.": "• Antes de vincular, el §aP2P §aseleccionado y §7(si es para salida) se deben vincular §by los §bconectores del §7objetivo deben ser eliminados.",
+  "• Before binding, the §aselected §aP2P §7and §bbind §btarget §7(if output) have their connections removed.": "• Antes de vincular, los §ados §aP2P §7seleccionados y el §bnodo de §bentrada §7(si existe) deben tener sus conexiones eliminadas.",
+  "• Before binding, the §bbind §btarget §7has its connections removed.": "• Antes de vincular, el §bobjetivo §bvinculado §7tiene sus conexiones eliminadas.",
+  "• The §aselected P2P §7becomes the same type as its new input, and the §bbind §btarget §7is added to the output list.": "• El §aP2P seleccionado §7se convierte en el mismo tipo que su nueva entrada, y el §benlace §bdestino §7se añade a la lista de salida.",
+  "• The §aselected P2P §7becomes the the §6output§7, while the §bbind §btarget §7becomes the §9input§7.": "• El §anodo P2P §7seleccionado §6se convierte en la §7salida§b, mientras que el §bnodo de destino §7se convierte en la §9entrada§7.",
+  "• The §aselected P2P §7becomes the the §9input§7, while the §bbind §btarget §7becomes the §6output§7.": "• El §aP2P seleccionado §7se convierte en la §9entrada§7, mientras que el §bpuente §bdestino §7se convierte en la §6salida§7.",
+  "• The §aselected §aP2P §7becomes the §9input§7, while the §bbind §btarget §7is added to the list of the §aselected §aP2P's §6outputs§7.": "• El §anodo P2P §aseleccionado §7se convierte en la §9entrada§7, mientras que el §bnodo de destino §bse añade a la lista de las §7entradas §adel §anodo P2P §6seleccionado§7.",
+  "• The §bbind target §7becomes the same type as its new input, and is added to the output list.": "• El §bP2P de destino §7se convierte en el mismo tipo que su nueva entrada, y se añade a la lista de salidas.",
+  "• The §bbind target §7becomes the same type as its new input.": "• El §bP2P de destino §7se convierte en el mismo tipo que su nueva entrada.",
+  "• §aSelected P2P §7must be an §9input.": "• §aEl P2P seleccionado §7debe ser una §9entrada."
+ }
+}

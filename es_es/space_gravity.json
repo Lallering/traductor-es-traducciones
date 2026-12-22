@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Space Gravity": "Gravedad espacial",
+  "Zero Gravity Boost": "Impulso Zero Gravity",
+  "Zero Gravity Roll Left": "Giro a la izquierda Zero Gravity",
+  "Zero Gravity Roll Right": "Giro a la derecha Zero Gravity",
+  "Zero Gravity Thrust Backward": "Empuje hacia atrás Zero Gravity",
+  "Zero Gravity Thrust Down": "Empuje hacia abajo Zero Gravity",
+  "Zero Gravity Thrust Forward": "Empuje hacia adelante Zero Gravity",
+  "Zero Gravity Thrust Up": "Empuje hacia arriba Zero Gravity"
+ }
+}

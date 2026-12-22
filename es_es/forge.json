@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Set this to true to enable living entities to use items with durations of 0. Fixes being able to use Eyes of Ender repeatedly by holding down the use button. Disabled by default as it could change interactions with items of existing mods.": "Establezca esto en verdadero para permitir que las entidades vivientes utilicen artículos con duraciones de 0. Corrige la posibilidad de utilizar repetidamente los Ojos de Ender manteniendo pulsado el botón de uso. Deshabilitado por defecto, ya que podría alterar las interacciones con artículos de mods existentes.",
+  "When enabled, Forge will allow mipmaps to be lowered in real-time. This is the default behavior in vanilla. Use this if you experience issues with resource packs that use textures lower than 8x8.": "Cuando está activado, Forge permitirá que las mipmaps se reduzcan en tiempo real. Este es el comportamiento predeterminado en la versión original. Úselo si experimenta problemas con los packs de recursos que utilizan texturas inferiores a 8x8."
+ }
+}

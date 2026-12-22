@@ -1,0 +1,30 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allow deleting recipes by hovering them in the recipe viewer (EMI/JEI/RRV) and pressing Delete": "Permite eliminar recetas al pasar el ratón sobre ellas en el visor de recetas (EMI/JEI/RRV) y pulsar Eliminar",
+  "Click to restore this recipe": "Haz clic para restaurar esta receta",
+  "Could not restore recipe %s (not in cache or already exists)": "No se pudo restaurar la receta %s (no está en la caché o ya existe)",
+  "Enable Dev Mode": "Activar modo de desarrollador",
+  "General": "General",
+  "Ignored Tags": "Etiquetas ignoradas",
+  "List of specific namespaced tags to retain when removing items with Reliable Remover": "Lista de nombrespaces específicos para conservar al eliminar elementos con Reliable Remover",
+  "Recipe Deleted": "Receta eliminada",
+  "Reliable Recipes Config": "Configuración de Reliable Recipes",
+  "Reliable Recipes: Could not find recipe %s": "Reliable Recipes: No se encontró la receta %s",
+  "Reliable Recipes: Deleted recipe %s ": "Reliable Recipes: Receta eliminada %s ",
+  "Reliable Recipes: Dev mode is disabled in the server's Reliable Recipes config.": "Reliable Recipes: El modo de desarrollador está desactivado en la configuración de Reliable Recipes del servidor.",
+  "Reliable Recipes: Enable dev mode in the Reliable Recipes config to delete recipes.": "Reliable Recipes: Activa el modo de desarrollador en la configuración de Reliable Recipes para eliminar recetas.",
+  "Reliable Recipes: The server doesn't have Reliable Recipes installed.": "Reliable Recipes: El servidor no tiene instalado Reliable Recipes.",
+  "Reliable Recipes: You need OP to delete recipes.": "Reliable Recipes: Necesitas permisos de administrador para eliminar recetas.",
+  "Reload Recipe Viewer After Removal": "Recargar el visor de recetas después de la eliminación",
+  "Reload the recipe viewer (EMI/RRV) immediately after recipe removal": "Recargar el visor de recetas (EMI/RRV) inmediatamente después de eliminar una receta",
+  "Restored recipe %s": "Recuperada la receta %s",
+  "Show Chat Messages": "Mostrar mensajes en el chat",
+  "Show Toast": "Mostrar notificación",
+  "Show a toast after removing a recipe through the recipe viewer (EMI/JEI/RRV)": "Mostrar una notificación después de eliminar una receta a través del visor de recetas (EMI/JEI/RRV)",
+  "Show chat feedback after removing a recipe through the recipe viewer (EMI/JEI/RRV)": "Mostrar comentarios en el chat después de eliminar una receta a través del visor de recetas (EMI/JEI/RRV)",
+  "[UNDO]": "[DESHACER]",
+  "§c[Reliable Recipes] Could not determine recipe ID or output.": "§c[Reliable Recipes] No se pudo determinar el ID de la receta o la salida.",
+  "§c[Reliable Recipes] This recipe does not provide an ID and cannot be deleted dynamically.": "§c[Reliable Recipes] Esta receta no proporciona un ID y no puede ser eliminada dinámicamente."
+ }
+}

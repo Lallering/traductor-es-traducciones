@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s shared %s": "%s compartió %s",
+  "%s shared book %s": "%s compartió libro %s",
+  "%s shared book entry %s": "%s compartió entrada de libro %s",
+  "%s shared quest %s": "%s compartió misión %s",
+  "%s shared recipe %s": "%s compartió receta %s",
+  "Not verified by the server": "No ha sido verificado por el servidor",
+  "Player %s can share things again": "El jugador %s puede compartir cosas de nuevo",
+  "Player %s is already banned": "El jugador %s ya está baneado",
+  "Player %s is not banned": "El jugador %s no está baneado",
+  "Player %s is now banned from sharing things": "El jugador %s ahora está baneado de compartir cosas",
+  "Quest cannot be opened as it is not visible to you": "La misión no se puede abrir, ya que no es visible para ti",
+  "Server has restricted resource sharing for you": "El servidor ha restringido el intercambio de recursos para ti",
+  "Share resource": "Compartir recurso",
+  "Showcaser": "Showcaser",
+  "Showcaser storage and config reloaded successfully": "Almacenamiento y configuración de Showcaser se han reloaded correctamente",
+  "Verified by the server": "Verificado por el servidor"
+ }
+}

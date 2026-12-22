@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Added to list X: %s, Y: %s, Z: %s": "Añadido a la lista X: %s, Y: %s, Z: %s",
+  "Batch Output": "Salida por lotes",
+  "Cant add more then %s entry's into the queue": "No se pueden añadir más de %s entradas en la cola",
+  "Cleared all saved connections": "Borrado de todas las conexiones guardadas",
+  "Current Mode: %s": "Modo actual: %s",
+  "Exact Amount": "Cantidad exacta",
+  "ME Wireless Advanced Setup Kit": "Kit de configuración avanzada inalámbrica",
+  "Open Wireless Ex. Crafting Terminal": "Abrir Terminal de fabricación Wireless Ex",
+  "Stored Connections (%s/%s):": "Conexiones guardadas (%s/%s):",
+  "Swapped Mode to: %s": "Modo cambiado a: %s",
+  "Wireless Extended Crafting Terminal": "Terminal de fabricación extendida inalámbrica",
+  "§4Cant add a duplicate connector": "§4No se pueden añadir conectores duplicados",
+  "§bAdd": "§bAñadir",
+  "§dUse": "§dUsar"
+ }
+}

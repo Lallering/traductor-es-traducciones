@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "GoProne is not installed on this server! Pressing keybinds to go prone will not work!": "GoProne no está instalado en este servidor! Presionar las teclas asignadas para agacharse no funcionará!",
+  "Prone": "Agacharse",
+  "Prone (Toggle)": "Agacharse (Alternar)"
+ }
+}

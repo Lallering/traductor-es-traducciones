@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Blue cube: Normal ME devices, they have enough channel and can pass 8 channels.": "Cubo azul: Dispositivos ME normales, tienen suficientes canales y pueden pasar 8 canales.",
+  "Blue link: This link can hold 8 channels at most.": "Enlace azul: Este enlace puede contener como máximo 8 canales.",
+  "Click any block, cable or device that connect to the ME network, you will see every device's status and how they connect  to each other.": "Haz clic en cualquier bloque, cable o dispositivo que se conecte a la red ME, verás el estado de cada dispositivo y cómo se conectan entre sí.",
+  "Different colors and shapes stand for different status.": "Los diferentes colores y formas representan diferentes estados.",
+  "Full: Display all network status.": "Full: Mostrar todo el estado de la red.",
+  "Have you ever suffered from finding out which device in your ME network is offline? Or just want to see how your network is working? Here is the ME Network Analyser!": "¿Alguna vez has sufrido al descubrir qué dispositivo de tu red ME está fuera de línea? ¿O solo quieres ver cómo funciona tu red? Aquí tienes el Analizador de Red ME!",
+  "Links: Only display link status.": "Enlaces: Mostrar solo el estado de los enlaces.",
+  "ME Network Analyser has 5 modes.": "El Analizador de Red ME tiene 5 modos.",
+  "No Number: Don't display channel numbers.": "Sin Número: No mostrar números de canales.",
+  "Nodes: Only display node status.": "Nodos: Mostrar solo el estado de los nodos.",
+  "Notice that the maximum channel number actually depends on your ME Channel Mode. Analyser won't show channel numbers when  Infinity Channel mode is on.": "Ten en cuenta que el número máximo de canales depende realmente de tu Modo de Canal ME. El Analizador no mostrará números de canales cuando el Modo de Canal Infinidad esté activado.",
+  "Numbers: The number of channels that is carried by this link.": "Números: La cantidad de canales que transporta este enlace.",
+  "P2P: Only display ME P2P links.": "P2P: Mostrar solo enlaces ME P2P.",
+  "Pink link: It is a ME P2P link.": "Enlace rosa: Es un enlace ME P2P.",
+  "Red cube: Offline ME devices, they don't enough channel.": "Cubo rojo: Dispositivos ME fuera de línea, no tienen suficientes canales.",
+  "Yellow cube: Dense ME devices, they have enough channel and can pass 32 channels.": "Cubo amarillo: Dispositivos ME densos, tienen suficientes canales y pueden pasar 32 canales.",
+  "Yellow link: This link can hold 32 channels at most.": "Enlace amarillo: Este enlace puede contener como máximo 32 canales.",
+  "You also can change node or link color.": "También puedes cambiar el color de los nodos o enlaces.",
+  "You can change the analysis mode and colors in Config GUI.": "Puedes cambiar el modo de análisis y los colores en la GUI de Configuración."
+ }
+}

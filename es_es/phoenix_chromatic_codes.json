@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "&[sunset]This is a named sunset effect.": "Este es un efecto de atardecer con nombre.",
+  "&pThis is a pulse effect using ampersand.": "Este es un efecto de pulso usando el símbolo '&'.",
+  "§[rainbow]This is a named rainbow effect.": "Este es un efecto de arcoíris con nombre.",
+  "§wExtremely Heat-Stable Casing": "Carcasa extremadamente resistente al calor",
+  "§wThis is a wave effect using section symbol.\n hello": "Este es un efecto de ola usando el símbolo '§w'.\n hola"
+ }
+}

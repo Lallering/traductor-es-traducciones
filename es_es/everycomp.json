@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "The Every Compat Modules from the following supported mods had errors while loading. This usually means that the respective mods might have recently updated with breaking changes, requiring a future Every Compat update, or that one of the two mods' module is outdated.\nThe game can't proceed, but you can try to downgrade these supported mods to previous version & wait for an update: %s": "Los módulos Every Compat de los siguientes mods tienen errores al cargar. Esto suele significar que los respectivos mods se han actualizado recientemente con cambios incompatibles, lo que requiere una futura actualización de Every Compat, o que uno de los dos módulos del mod está desactualizado.\nEl juego no puede continuar, pero puede intentar desinstalar estos módulos compatibles a una versión anterior y esperar una actualización: %s",
+  "──────────────────────────────── RECHISELED BLOCKS ────────────────────────────────": "──────────────────────────────── BLOQUES RECONFIGURADOS ────────────────────────────────",
+  "──────────────────────────────── RECHISELED SLABS ────────────────────────────────": "──────────────────────────────── REVESTIMIENTOS RECONFIGURADOS ────────────────────────────────",
+  "──────────────────────────────── RECHISELED STAIRS ────────────────────────────────": "──────────────────────────────── ESCALERAS RECONFIGURADAS ────────────────────────────────"
+ }
+}
