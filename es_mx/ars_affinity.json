@@ -1,0 +1,32 @@
+{
+ "revisadas": {},
+ "ia": {
+  "主动亲和能力冷却": "Tiempo de espera de la habilidad activa",
+  "亲和锚定护符": "Amuleto de anclaje de afinidad",
+  "偏转冷却": "Tiempo de espera de la desviación",
+  "召唤亲和": "Afinidad a la conjuración",
+  "土元素亲和": "Afinidad a la tierra",
+  "失忆": "Amnesia ritual",
+  "寒冰轰击冷却": "Tiempo de espera de la explosión de hielo",
+  "幽灵步伐冷却": "Tiempo de espera del paso fantasmal",
+  "护佑场": "Santuario",
+  "护佑场冷却": "Tiempo de espera del santuario",
+  "换位冷却": "Enfriamiento de cambio",
+  "操纵亲和": "Afinidad a la manipulación",
+  "气元素亲和": "Afinidad al aire",
+  "气元素冲刺冷却": "Tiempo de espera del desplazamiento aéreo",
+  "水元素亲和": "Afinidad acuática",
+  "水润": "Hidratado",
+  "沉默": "Silenciado",
+  "泡泡护盾冷却": "Tiempo de espera del escudo de burbujas",
+  "火元素亲和": "Afinidad al fuego",
+  "火元素冲刺冷却": "Tiempo de espera del desplazamiento ígneo",
+  "灵魂亲和": "Afinidad al ánima",
+  "石肤冷却": "Enfriamiento de piel pétrea",
+  "群集": "Enjambre",
+  "群集冷却": "Enfriamiento de enjambre",
+  "诅咒场冷却": "Tiempo de espera del campo de maldición",
+  "防护亲和": "Afinidad de protección",
+  "震地冷却": "Tiempo de espera del golpe sísmico"
+ }
+}

@@ -93,6 +93,10 @@
   "West": "Oeste",
   "Which machine is the player in?!": "¿En qué máquina está el jugador(a)?!",
   "You are not the room owner; only %s may make changes.": "No eres el dueño de la habitación; solo %s puede realizar cambios.",
-  "You fumble with the shrinking device, to no avail. It refuses to work.": "Manipulas el dispositivo de reducción sin éxito. Se niega a funcionar."
+  "You fumble with the shrinking device, to no avail. It refuses to work.": "Manipulas el dispositivo de reducción sin éxito. Se niega a funcionar.",
+  "压缩空间壁": "Muro compacto",
+  "原子扩展模块": "Módulo de expansión atómica",
+  "原子紧缩模块": "Módulo de contracción atómica",
+  "紧实型压缩空间壁": "Muro compacto reforzado"
  }
 }

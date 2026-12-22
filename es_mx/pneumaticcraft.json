@@ -1621,6 +1621,11 @@
   "⚠ The variable name of the Coordinate Operator cannot be empty.": "⚠ El nombre de la variable del Operador de Coordenada no puede estar Vacío.",
   "⚠ Warning: Coordinate Piece %s will NOT be changed, as it is probably an offset rather than a position.": "⚠ Advertencia: La pieza de Coordenada %s NO cambiará, ya que probablemente es un desplazamiento en lugar de una posición.",
   "⚠ Warning: Coordinate Piece %s will be changed.": "⚠ Advertencia: La pieza de Coordenada %s cambiará.",
-  "⚠ You cannot have variables in the main Coordinate Operator when converting.": "⚠ No puedes tener variables en el Operador de Coordenada principal al convertir."
+  "⚠ You cannot have variables in the main Coordinate Operator when converting.": "⚠ No puedes tener variables en el Operador de Coordenada principal al convertir.",
+  "植物油桶": "Cubo de aceite vegetal",
+  "流体混合器": "Mezclador de fluidos",
+  "物品过滤器": "Filtro de objetos",
+  "铁钻头": "Taladro de hierro",
+  "铜粒": "Pepita de cobre"
  }
 }
