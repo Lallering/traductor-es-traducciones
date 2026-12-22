@@ -9,6 +9,7 @@
   "Torches have been dumped to the log file": "Las antorchas han sido exportadas al archivo de registro.",
   "Torchmaster": "Torchmaster",
   "Torchmaster range display disabled": "Visualización del alcance de la antorcha desactivada.",
-  "Torchmaster range display enabled - Shift+Right-Click with empty hand to disable": "Visualización del alcance de la antorcha activada. Mantén presionada la tecla Shift y haz clic con el botón derecho con la mano vacía para desactivar."
+  "Torchmaster range display enabled - Shift+Right-Click with empty hand to disable": "Visualización del alcance de la antorcha activada. Mantén presionada la tecla Shift y haz clic con el botón derecho con la mano vacía para desactivar.",
+  "隐形光源": "Luz invisible"
  }
 }

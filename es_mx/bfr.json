@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "固化核废料": "Residuo nuclear solidificado",
+  "激光聚焦矩阵": "Matriz de enfoque láser",
+  "聚变反应堆控制器": "Controlador de reactor de fusión",
+  "聚变反应堆框架": "Marco de reactor de fusión",
+  "聚变反应堆端口": "Puerto de reactor de fusión",
+  "聚变反应堆逻辑适配器": "Adaptador lógico de reactor de fusión",
+  "辐照器": "Irradiador",
+  "辐照金矿石": "Mineral de oro irradiado",
+  "辐照铀矿石": "Mineral de uranio irradiado",
+  "辐照铁矿石": "Mineral de hierro irradiado",
+  "辐照铅矿石": "Mineral de plomo irradiado",
+  "辐照铜矿石": "Mineral de cobre irradiado",
+  "辐照锇矿石": "Mineral de osmio irradiado",
+  "辐照锡矿石": "Mineral de estaño irradiado"
+ }
+}

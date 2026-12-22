@@ -72,6 +72,10 @@
   "Uses exact mode": "Usa el modo exacto",
   "Uses fluids from %s for %s": "Usa fluidos de %s para %s",
   "Uses items from %s for %s": "Usa objetos de %s para %s",
-  "and was stopped to avoid server strain.": "y se detuvo para evitar la sobrecarga del servidor."
+  "and was stopped to avoid server strain.": "y se detuvo para evitar la sobrecarga del servidor.",
+  "富石英铁": "Gallina de hierro enriquecido con cuarzo",
+  "扳手": "Llave inglesa",
+  "检测": "Detección",
+  "线缆": "Cables"
  }
 }

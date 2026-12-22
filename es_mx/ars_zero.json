@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "冰方体": "Entidad de vóxel de hielo",
+  "冰方体生成器": "Generador de vóxel de hielo",
+  "初学者法术杖": "Bastón de hechizos del aprendiz",
+  "多阶段法术炮塔": "Torreta de hechizos multifásica",
+  "大法师法术杖": "Bastón de hechizos del archimago",
+  "奥术方体": "Entidad de vóxel arcano",
+  "奥术方体生成器": "Generador de vóxel arcano",
+  "岩方体": "Entidad de vóxel de piedra",
+  "岩方体生成器": "Generador de vóxel de piedra",
+  "心灵术士饰冠": "Diadema del lanzador de hechizos",
+  "方块组": "Grupo de bloques",
+  "无趣饰冠": "Diadema apagada",
+  "水方体": "Entidad de vóxel de agua",
+  "水方体生成器": "Generador de vóxel de agua",
+  "法师法术杖": "Bastón de hechizos del mago",
+  "火方体": "Entidad de vóxel de fuego",
+  "火方体生成器": "Generador de vóxel de fuego",
+  "至高木棍": "Varita de madera arcana",
+  "重力消除": "Gravedad cero",
+  "雷方体": "Entidad de vóxel de rayo",
+  "雷方体生成器": "Generador de vóxel de rayo",
+  "风方体": "Entidad de vóxel de viento",
+  "风方体生成器": "Generador de vóxel de viento"
+ }
+}
