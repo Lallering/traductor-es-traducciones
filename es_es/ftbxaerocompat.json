@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Claimed: %d / %d": "Reclamado: %d / %d",
+  "Displays the FTB Chunks claims on the minimap.": "Muestra las zonas reclamadas de FTB en el minimapa.",
+  "FTB Claims On Minimap": "Zonas reclamadas de FTB en el minimapa",
+  "Force loaded: %d / %d": "Cargado forzadamente: %d / %d"
+ }
+}

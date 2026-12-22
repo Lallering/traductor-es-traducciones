@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Bad recipe %s found, see log for details": "Receta %s incorrecta encontrada, consulta el registro para más detalles",
+  "Clear crafting grid\n(Hold shift to prefer\nside inventories)": "Limpiar la rejilla de crafteo\n(Mantén Shift para preferir\nlos inventarios laterales)",
+  "Crafting Station": "Estación de trabajo",
+  "Crafting Station Slab": "Losa de estación de trabajo",
+  "Locked Slots in this container!\nJEI can no longer pull resources from output-only slots, e.g. a furnace's output result slot.\n\nPlease move those items to normal storage slots to use!": "Espacios bloqueados en este contenedor!\nJEI ya no puede extraer recursos de los espacios de salida, por ejemplo, el espacio de salida de un horno.\n\nPor favor, mueve esos objetos a espacios de almacenamiento normales para poder usarlos!",
+  "Use Connected Resources: False": "Usar recursos conectados: Falso",
+  "Use Connected Resources: True": "Usar recursos conectados: Verdadero"
+ }
+}

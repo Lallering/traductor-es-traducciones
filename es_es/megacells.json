@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   "%s not installed.": "%s no instalado.",
+  "(AppMek) Allow Spent Nuclear Waste": "(AppMek) permitir residuos nucleares gastados",
   "16M MEGA Chemical Storage Cell": "Celda de almacenamiento químico MEGA de 16M",
   "16M MEGA Crafting Storage": "Unidad de creación MEGA de 16M",
   "16M MEGA Experience Storage Cell": "Celda de almacenamiento de experiencia MEGA de 16M",
@@ -79,7 +80,9 @@
   "64M Portable Source Cell": "Celda de fuente portátil de 64M",
   "A lot.": "Mucho.",
   "Accumulation Processor": "Procesador de acumulación",
+  "Bulk Compression chain limit": "Límite de la cadena de compresión",
   "Compression Card": "Tarjeta de compresión",
+  "Decompression Pattern": "Patrón de descompresión",
   "Greater Energy Card": "Tarjeta energética superior",
   "Inscriber Accumulation Press": "Prensa de acumulación",
   "ME Cell Dock": "Base para celda ME",
@@ -101,6 +104,7 @@
   "MEGA Soul Cell Housing": "Carcasa de celda de alma MEGA",
   "MEGA Source Cell Housing": "Carcasa de celda de fuente MEGA",
   "MEGA Transmutation Interface": "Interfaz de transmutación MEGA",
+  "Mismatched filter!": "Filtro incorrecto!",
   "Not yet available.": "Aún no disponible.",
   "Old red-purple colours for both AE2 and MEGA cell tiers.": "Colores rojo-púrpura antiguos para los niveles de celda de AE2 y MEGA.",
   "Portable Cell Workbench": "Mesa de trabajo de células portátil",
@@ -113,6 +117,8 @@
   "Sky Steel Block": "Bloque de acero celeste",
   "Sky Steel Ingot": "Lingote de acero celeste",
   "Superdense Energy Cell": "Celda de energía superdensa",
-  "Supports processing patterns only.": "Solo admite patrones de procesamiento."
+  "Supports processing patterns only.": "Solo admite patrones de procesamiento.",
+  "The maximum number of variants that a compression-enabled Bulk Cell may report as being stored.": "El número máximo de variantes que una celda Bulk habilitada para la compresión puede informar que están almacenadas.",
+  "Whether the MEGA Radioactive Cell should be able to store Spent Nuclear Waste.": "Si la MEGA Célula Nuclear debe poder almacenar residuos nucleares gastados."
  }
 }

@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Best left at 1.": "Lo mejor es dejarlo en 1.",
+  "May also affect in-game performance.": "También puede afectar al rendimiento del juego.",
+  "Note: Increasing is known to decrease performance.": "Nota: Aumentar puede afectar negativamente al rendimiento.",
+  "This value greatly affect load times.": "Este valor afecta significativamente a los tiempos de carga."
+ }
+}

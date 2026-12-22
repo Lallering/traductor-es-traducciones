@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allow molecules to spin": "Permitir que las moléculas giren",
+  "Alloys": "Aleaciones",
+  "Aromantic Benzene": "Aromántico",
+  "Benzene render mode": "Modo de renderizado de benceno",
+  "Color element symbols": "Símbolos de elementos de color",
+  "Colors": "Colores",
+  "Debug mode": "Modo de depuración",
+  "Default element color": "Color predeterminado del elemento",
+  "Enable mod": "Activar modo",
+  "Fun": "Divertido",
+  "Minimum brightness for colored elements": "Brillo mínimo para los elementos de color",
+  "Molecule scale": "Escala de la molécula",
+  "Molecules": "Moléculas",
+  "Only show drawings when pressing Shift": "Mostrar solo los dibujos al presionar Shift",
+  "Radius of the alloy composition pie chart": "Radio del diagrama circular de composición de la aleación",
+  "Recursively decompose alloys into their constituent elements": "Descomponer recursivamente las aleaciones en sus elementos constituyentes",
+  "Show alloy composition charts": "Mostrar diagramas de composición de aleaciones",
+  "Show molecule drawings": "Mostrar dibujos de moléculas",
+  "Show percentages of alloy components by mass": "Mostrar porcentajes de los componentes de la aleación por masa",
+  "Spin speed multiplier": "Multiplicador de velocidad de rotación",
+  "Use material colors for elements": "Usar colores de materiales para los elementos"
+ }
+}

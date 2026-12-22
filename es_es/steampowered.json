@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Brass Flywheel": "Rueda de inercia impulsada por vapor",
+  "Burning Efficiency: %s": "Eficiencia de combustión: %s",
+  "Create: Steam Powered": "Crear: Alimentado con vapor",
+  "Furnace Engine": "Motor de horno",
+  "However, power up higher level of engine require higher amount of steam, boiler and burner should match the level.": "Sin embargo, encender motores de nivel superior requiere una mayor cantidad de vapor, caldera y quemador deben coincidir con el nivel.",
+  "However, power up higher level of flywheel require higher amount of steam, boiler and burner should match the level.": "Sin embargo, encender ruedas de inercia de nivel superior requiere una mayor cantidad de vapor, caldera y quemador deben coincidir con el nivel.",
+  "Steam Bucket": "Cubo de vapor",
+  "Using Engines made of Aluminium or Stainless Steel will increase efficiency and generated capacity of the Flywheel.": "El uso de motores hechos de aluminio o acero inoxidable aumentará la eficiencia y la capacidad generada del motor.",
+  "Using Flywheels made of Aluminium or Stainless Steel will increase efficiency and generated capacity of the Flywheel.": "El uso de ruedas de inercia hechas de aluminio o acero inoxidable aumentará la eficiencia y la capacidad generada de la rueda de inercia.",
+  "You can build a structure to make flywheels driving pumps itself.": "Puede construir una estructura para que las ruedas de inercia impulsen las bombas por sí mismas.",
+  "You may use pumps to pump steam so that you will get max stress capacity.": "Puede utilizar bombas para bombear vapor, de modo que obtendrá la máxima capacidad de estrés."
+ }
+}

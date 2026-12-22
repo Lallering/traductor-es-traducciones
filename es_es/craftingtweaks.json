@@ -1,7 +1,13 @@
 {
  "revisadas": {},
  "ia": {
+  "A list of modid:name entries that will not be crafted by the compress key.": "Una lista de entradas modid:name que no se fabricarán con la tecla (de)comprimir.",
+  "Add mod ids here of mods that you wish to disable Crafting Tweaks support for.": "Añade aquí los ids de los mods para los que no quieres que Crafting Tweaks funcione.",
+  "If set to true, right-clicking the result slot in a crafting table will craft a full stack.": "Si se establece en true, hacer clic derecho en la ranura del resultado en una mesa de trabajo fabricará una pila completa.",
   "Offset from the right when repositioning the vanilla recipe book button.": "Desplazamiento desde la derecha al reposicionar el botón del libro de recetas de Vainilla.",
-  "Offset from the top when repositioning the vanilla recipe book button.": "Desplazamiento desde la parte superior al reposicionar el botón del libro de recetas de Vainilla."
+  "Offset from the top when repositioning the vanilla recipe book button.": "Desplazamiento desde la parte superior al reposicionar el botón del libro de recetas de Vainilla.",
+  "Set this to false if you want the (de)compress feature to work outside of crafting GUIs (only works if installed on server while in the player inventory)": "Establece esto en false si quieres que la función (de)comprimir funcione fuera de las GUIs de fabricación (solo funciona si está instalado en el servidor mientras estás en el inventario del jugador)",
+  "Set to 'DEFAULT' to enable both buttons and hotkeys. Set to 'BUTTONS' to enable buttons only. Set to 'HOTKEYS' to enable hotkeys only. Set to 'DISABLED' to disable completely.": "Establece en 'DEFAULT' para habilitar ambos botones y atajos de teclado. Establece en 'BUTTONS' para habilitar solo los botones. Establece en 'HOTKEYS' para habilitar solo los atajos de teclado. Establece en 'DISABLED' para desactivar por completo.",
+  "We both know JEI is much better. This option hides Vanilla's crafting book button instead of moving it.": "Sabemos que JEI es mucho mejor. Esta opción oculta el botón del libro de recetas de Vanilla en lugar de moverlo."
  }
 }

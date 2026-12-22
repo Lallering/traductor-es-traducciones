@@ -1,6 +1,14 @@
 {
  "revisadas": {},
  "ia": {
-  "Create: Hypertube": "Create: Hipertubo"
+  "A Redstone Detector Attachment can toggle between both forced modes.": "Un accesorio de Detector de Redstone puede alternar entre ambos modos forzados.",
+  "Create: Hypertube": "Create: Hipertubo",
+  "Hypertube Funnel": "Embudos de hipertubo",
+  "Hypertube Splitter": "Divisor de hipertubo",
+  "On Center mode, travelers are always routed through the front tube.": "En el modo Central, los viajeros siempre se dirigen por el tubo principal.",
+  "On Continue mode, travelers always keep going through the side tubes.": "En el modo Continuo, los viajeros siempre siguen por los tubos laterales.",
+  "Right Click it with a Wrench to cycle through the Splitter modes.": "Haz clic derecho con una Llave inglesa para alternar entre los modos del divisor.",
+  "The Hypertube Splitter can link up to three tubes, branching a line into multiple paths.": "El Divisor de hipertubo puede conectar hasta tres tubos, ramificando una línea en múltiples caminos.",
+  "While traveling, you can pick where to go with your movement keys.": "Mientras viajas, puedes elegir tu camino con las teclas de movimiento."
  }
 }

@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Current Terminal: %s": "Terminal actual: %s",
+  "Enable Pick Block": "Activar recogida de bloques",
+  "Magnet": "Imán",
+  "Magnet Off, Pickup to ME": "Imán desactivado, recogida en ME",
+  "Magnet Settings": "Configuración del imán",
+  "Open Wireless Filter Terminal": "Abrir Terminal de filtros inalámbrica",
+  "Pickup to ME System": "Sistema de recogida en ME",
+  "Stow stack in hand into ME System": "Guardar pila en la mano en el sistema ME",
+  "Wireless Filter Terminal": "Terminal de filtros inalámbrica",
+  "Wireless Terminal Settings": "Configuración del terminal inalámbrico"
+ }
+}
