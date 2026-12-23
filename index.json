@@ -4516,6 +4516,11 @@
    "revisadas": 0,
    "ia": 21
   },
+  "es_es/arcane_framework.json": {
+   "hash": "1491ce1df03353d4",
+   "revisadas": 0,
+   "ia": 231
+  },
   "es_es/arcaneessenceblock.json": {
    "hash": "27a75833b6dfb499",
    "revisadas": 0,
@@ -4570,6 +4575,11 @@
    "hash": "83461230c8ed41e9",
    "revisadas": 0,
    "ia": 49
+  },
+  "es_es/artificers_almanac.json": {
+   "hash": "b06788ffcdfae008",
+   "revisadas": 0,
+   "ia": 1292
   },
   "es_es/arts_and_crafts.json": {
    "hash": "d0cdb3da9296735a",
@@ -6302,9 +6312,9 @@
    "ia": 187
   },
   "es_es/irons_lib.json": {
-   "hash": "046fdf54ae7831b7",
+   "hash": "98ee7e2429811096",
    "revisadas": 0,
-   "ia": 76
+   "ia": 78
   },
   "es_es/irons_patreon_lib.json": {
    "hash": "ee21151d018dfe37",
@@ -6312,9 +6322,9 @@
    "ia": 2
   },
   "es_es/irons_spellbooks.json": {
-   "hash": "26a252554426f706",
+   "hash": "90d7b38d69a267f3",
    "revisadas": 0,
-   "ia": 442
+   "ia": 443
   },
   "es_es/item_collectors.json": {
    "hash": "722174ed8b915de5",
@@ -6352,9 +6362,9 @@
    "ia": 1
   },
   "es_es/jei.json": {
-   "hash": "dfa92918340912cb",
+   "hash": "139d1af9bf92b44e",
    "revisadas": 0,
-   "ia": 251
+   "ia": 257
   },
   "es_es/jellies.json": {
    "hash": "905836a327e9a605",
