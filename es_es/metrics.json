@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  " and %s more": " y %s más",
+  " with help of ": " con la ayuda de ",
+  "%s committed suicide": "%s se suicidó",
+  "%s died": "%s murió",
+  "%s finishes off %s after %s": "%s termina con %s después de %s",
+  "%s killed %s": "%s mató a %s",
+  "%s teamkilled %s": "%s eliminó a %s",
+  "PvP Damage: %s dealt %s damage to %s": "Daño PvP: %s infligió %s de daño a %s"
+ }
+}

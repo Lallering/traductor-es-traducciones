@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cannot name a layer definition 'bottom', it is a reserved value": "No se puede nombrar la definición de capa 'bottom', es un valor reservado",
+  "Chalk": "Tiza",
+  "Cycle encountered between layer definitions:\n%s": "Se ha detectado un ciclo entre las definiciones de capa:\n%s",
+  "Error encountered while parsing '%s' biome color definition": "Error al analizar la definición de color del bioma '%s",
+  "Error encountered while parsing '%s' color definition": "Error al analizar la definición de color '%s",
+  "Error encountered while parsing '%s' gradient definition": "Error al analizar la definición de gradiente '%s",
+  "Layer definitions could not be sorted, this may be due to a cycle between multiple definitions": "No se pudieron ordenar las definiciones de capa, esto puede deberse a un ciclo entre múltiples definiciones",
+  "Marble": "Mármol",
+  "This is not a TFC-like world! Cannot be visualized": "¡Este no es un mundo similar a TFC! No se puede visualizar",
+  "You do not have permission to visualize the world!": "No tiene permiso para visualizar este mundo!"
+ }
+}

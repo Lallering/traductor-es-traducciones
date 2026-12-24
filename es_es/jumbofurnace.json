@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Bigger on the Inside": "Más grande por dentro",
+  "Create a Jumbo Furnace item (possibly by smelting 27 furnaces in a Jumbo Furnace)": "Crear un objeto Horno Jumbo (posiblemente fundiendo 27 hornos en un Horno Jumbo)",
+  "Fully upgrade a Jumbo Furnace with a full stack of 64 Jumbo Furnaces": "Mejorar completamente un Horno Jumbo con una pila completa de 64 Hornos Jumbo",
+  "Furnaces All the Way Down": "Hornos hasta el final",
+  "Jumbo Furnace": "Horno Jumbo",
+  "Jumbo Furnace Upgrade": "Mejorar horno Jumbo",
+  "Jumbo Smelting": "Fundir con horno Jumbo",
+  "Multiblock Building": "Construcción Multiblock",
+  "Place 27 furnaces in a 3x3x3 cube to create the Jumbo Furnace": "Coloca 27 hornos en un cubo de 3x3x3 para crear el Horno Jumbo",
+  "Smaller on the Outside": "Más pequeño por fuera",
+  "The above item(s) can be placed in the upgrade slot of a Jumbo Furnace to increase the number of recipes it can smelt per cooking cycle.": "Los objetos anteriores pueden colocarse en la ranura de mejora de un Horno Jumbo para aumentar el número de recetas que puede fundir por ciclo de cocción.",
+  "Upgrade your Jumbo Furnace with a Jumbo Furnace": "Mejorar tu Horno Jumbo con un Horno Jumbo"
+ }
+}

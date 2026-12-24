@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
+  "Failed to load NBT": "No se pudo cargar el NBT",
+  "Hold ALT to see NBT": "Mantenga ALT para ver el NBT",
   "This %s is unable to take your energy.": "Este %s no puede recibir tu energía."
  }
 }

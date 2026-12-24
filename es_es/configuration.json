@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced": "Avanzado",
+  "Advanced mode": "Modo avanzado",
+  "After game restart": "Después de reiniciar el juego",
+  "Always": "Siempre",
+  "Apply": "Aplicar",
+  "Are you sure you want to discard your currently made changes?": "¿Está seguro de que desea descartar los cambios realizados?",
+  "Are you sure you want to reset config back to default values?": "¿Está seguro de que desea restablecer la configuración a los valores predeterminados?",
+  "Child value contains warnings": "El valor hijo contiene advertencias",
+  "Child value validation failed": "No se ha podido validar el valor hijo",
+  "Disabled": "Desactivado",
+  "Enabled": "Habilitado",
+  "In main menu": "En el menú principal",
+  "Not enough command arguments": "No se han proporcionado suficientes argumentos al comando",
+  "Open": "Abrir",
+  "Range: [%s;%s]": "Rango: [%s;%s]",
+  "Requires game restart to be applied": "Requiere reiniciar el juego para aplicar los cambios",
+  "Revert changes": "Revertir cambios",
+  "Revert to default": "Restablecer a los valores predeterminados",
+  "Save & Close": "Guardar y cerrar",
+  "Saved successfully": "Guardado correctamente",
+  "Saved: %s": "Guardado: %s",
+  "Synchronized": "Sincronizado",
+  "Unknown config '%s'": "Configuración desconocida '%s'",
+  "Will toggle rendering of advanced configuration fields for all mods": "Activar/desactivar la visualización de campos de configuración avanzados para todos los mods"
+ }
+}

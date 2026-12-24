@@ -1,5 +1,7 @@
 {
- "revisadas": {},
+ "revisadas": {
+  "新生魔艺包含法术构建、魔法设备、强大饰品，以及基于魔法实体的自动化。如果想要帮助开发或报告问题，欢迎加入社区：https://discord.gg/y7TMXZu。感谢你的游玩。": "Ars Nouveau incluye la creación de hechizos, dispositivos mágicos, poderosos adornos y automatización basada en entidades mágicas. Si deseas ayudar con el desarrollo o informar de problemas, Gracias por jugar."
+ },
  "ia": {
   "%1$s%2$s%3$s%4$s - 移动": "%1$s%2$s%3$s%4$s - Mover",
   "%1$s在试图逃离%2$s时被魔源浆果丛刺死了": "%1$s murió al ser atravesado por un arbusto de bayas mágicas mientras intentaba escapar de %2$s.",
@@ -935,7 +937,6 @@
   "斧：削皮": "Hacha: Desbastar",
   "新生魔艺": "Magia Renacida",
   "新生魔艺丨魔符": "Glifos de Ars Nouveau",
-  "新生魔艺包含法术构建、魔法设备、强大饰品，以及基于魔法实体的自动化。如果想要帮助开发或报告问题，欢迎加入社区：https://discord.gg/y7TMXZu。感谢你的游玩。": "Ars Nouveau incluye la creación de hechizos, dispositivos mágicos, poderosos adornos y automatización basada en entidades mágicas. Si deseas ayudar con el desarrollo o informar de problemas, únete a la comunidad: https://discord.gg/y7TMXZu. Gracias por jugar.",
   "新生魔艺可让有所抱负的法师们亲自书写强大的法术。消灭敌人、重塑世界、自动化任务、创造奇观，诸如此类，只需将创意倾注于法术构建即能实现。\n在施法之前，你需要先合成一本初学者法术书；它可以用来制造、存储法术，还可消耗魔力进行施放。\n升级法术书、习得新魔符、制造魔法装备，所有这些都能助你在施放全新而强大的法术上走得更远。": "El arcanismo te permite a los magos ambiciosos escribir sus propios hechizos poderosos. Destruye enemigos, remodela el mundo, automatiza tareas, crea maravillas, todo esto es posible simplemente canalizando tu creatividad en la construcción de hechizos. \nAntes de lanzar un hechizo, primero debes crear un libro de hechizos de aprendiz; se usa para crear, almacenar y lanzar hechizos consumiendo maná. \nMejora tus libros de hechizos, aprende nuevos glifos y crea equipo mágico, todo esto te ayudará a avanzar en el lanzamiento de hechizos nuevos y poderosos.",
   "新生魔艺支持者奖励已启用，非常感谢！奖励可在法术书的配置页面获取。": "La recompensa de patrocinador de Ars Nouveau está habilitada, ¡muchas gracias! La recompensa se puede obtener en la página de configuración del grimorio.",
   "新生魔艺有多种自动化手段，如法术炮塔、魔法小帮手、仪式等。\n从培育农作物和树木，到开采泥土与岩石，再到物品的合成与运输、烧炼、药水的酿造，这些均可通过上述方法中一种或多种综合实现。": "La Nueva Magia tiene varios métodos de automatización, como torretas de hechizos, asistentes mágicos y rituales.\nDesde cultivar cultivos y árboles, hasta extraer tierra y piedra, y luego sintetizar, transportar, refinar y elaborar pociones, todo esto se puede lograr mediante una o más de las técnicas anteriores.",
